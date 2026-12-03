@@ -5,23 +5,13 @@
     "description": ".NET Web Application with OpenID Connect.",
     "identifier": "dotnet-web-app",
     "logo_uri": "https://cimd.cerberauth.com/logos/dotnet.svg",
-    "keywords": [
-      "c#",
-      ".net"
-    ],
+    "keywords": ["c#", ".net"],
     "application_type": "web",
-    "grant_types": [
-      "authorization_code",
-      "refresh_token"
-    ],
-    "response_types": [
-      "code"
-    ],
+    "grant_types": ["authorization_code", "refresh_token"],
+    "response_types": ["code"],
     "token_endpoint_auth_method": "none",
     "scope": "openid offline_access profile email",
-    "redirect_uris": [
-      "http://localhost:3000/callback"
-    ]
+    "redirect_uris": ["http://localhost:3000/callback"]
   },
   {
     "client_id": "https://cimd.cerberauth.com/t/adonisjs-app-client.json",
@@ -29,25 +19,13 @@
     "description": "AdonisJS Application with OpenID Connect.",
     "identifier": "adonisjs-app",
     "logo_uri": "https://cimd.cerberauth.com/logos/adonisjs.svg",
-    "keywords": [
-      "javascript",
-      "typescript",
-      "node.js",
-      "adonisjs"
-    ],
+    "keywords": ["javascript", "typescript", "node.js", "adonisjs"],
     "application_type": "web",
-    "grant_types": [
-      "authorization_code",
-      "refresh_token"
-    ],
-    "response_types": [
-      "code"
-    ],
+    "grant_types": ["authorization_code", "refresh_token"],
+    "response_types": ["code"],
     "token_endpoint_auth_method": "none",
     "scope": "openid offline_access profile email",
-    "redirect_uris": [
-      "http://localhost:3000/callback"
-    ]
+    "redirect_uris": ["http://localhost:3000/callback"]
   },
   {
     "client_id": "https://cimd.cerberauth.com/t/angular-spa-client.json",
@@ -55,22 +33,13 @@
     "description": "Angular Single Page Application with OpenID Connect.",
     "identifier": "angular-spa",
     "logo_uri": "https://cimd.cerberauth.com/logos/angular.svg",
-    "keywords": [
-      "javascript",
-      "angular"
-    ],
+    "keywords": ["javascript", "angular"],
     "application_type": "spa",
-    "grant_types": [
-      "authorization_code"
-    ],
-    "response_types": [
-      "code"
-    ],
+    "grant_types": ["authorization_code"],
+    "response_types": ["code"],
     "token_endpoint_auth_method": "none",
     "scope": "openid profile email",
-    "redirect_uris": [
-      "https://cerberauth-angular-spa-oidc.pages.dev/callback"
-    ],
+    "redirect_uris": ["https://cerberauth-angular-spa-oidc.pages.dev/callback"],
     "client_uri": "https://cerberauth-angular-spa-oidc.pages.dev/",
     "example": {
       "name": "Angular SPA Example",
@@ -98,23 +67,10 @@
     "description": "Red Hat Ansible infrastructure automation and configuration management with OAuth 2.0.",
     "identifier": "ansible",
     "logo_uri": "https://cimd.cerberauth.com/logos/ansible.svg",
-    "keywords": [
-      "ansible",
-      "automation",
-      "iac",
-      "devops",
-      "redhat",
-      "configuration",
-      "cli"
-    ],
+    "keywords": ["ansible", "automation", "iac", "devops", "redhat", "configuration", "cli"],
     "application_type": "native",
-    "grant_types": [
-      "authorization_code",
-      "refresh_token"
-    ],
-    "response_types": [
-      "code"
-    ],
+    "grant_types": ["authorization_code", "refresh_token"],
+    "response_types": ["code"],
     "token_endpoint_auth_method": "none",
     "scope": "openid profile email",
     "redirect_uris": [
@@ -134,23 +90,13 @@
     "description": "Astro Application with OpenID Connect.",
     "identifier": "astro-app",
     "logo_uri": "https://cimd.cerberauth.com/logos/astro.svg",
-    "keywords": [
-      "javascript",
-      "astro"
-    ],
+    "keywords": ["javascript", "astro"],
     "application_type": "web",
-    "grant_types": [
-      "authorization_code",
-      "refresh_token"
-    ],
-    "response_types": [
-      "code"
-    ],
+    "grant_types": ["authorization_code", "refresh_token"],
+    "response_types": ["code"],
     "token_endpoint_auth_method": "none",
     "scope": "openid offline_access profile email",
-    "redirect_uris": [
-      "http://localhost:3000/callback"
-    ]
+    "redirect_uris": ["http://localhost:3000/callback"]
   },
   {
     "client_id": "https://cimd.cerberauth.com/t/golang-beego-app-client.json",
@@ -158,23 +104,13 @@
     "description": "Beego Application with OpenID Connect.",
     "identifier": "golang-beego-app",
     "logo_uri": "https://cimd.cerberauth.com/logos/golang.svg",
-    "keywords": [
-      "go",
-      "beego"
-    ],
+    "keywords": ["go", "beego"],
     "application_type": "web",
-    "grant_types": [
-      "authorization_code",
-      "refresh_token"
-    ],
-    "response_types": [
-      "code"
-    ],
+    "grant_types": ["authorization_code", "refresh_token"],
+    "response_types": ["code"],
     "token_endpoint_auth_method": "none",
     "scope": "openid offline_access profile email",
-    "redirect_uris": [
-      "http://localhost:3000/callback"
-    ]
+    "redirect_uris": ["http://localhost:3000/callback"]
   },
   {
     "client_id": "https://cimd.cerberauth.com/t/codeigniter-app-client.json",
@@ -182,23 +118,13 @@
     "description": "CodeIgniter Application with OpenID Connect.",
     "identifier": "codeigniter-app",
     "logo_uri": "https://cimd.cerberauth.com/logos/codeigniter.svg",
-    "keywords": [
-      "php",
-      "codeigniter"
-    ],
+    "keywords": ["php", "codeigniter"],
     "application_type": "web",
-    "grant_types": [
-      "authorization_code",
-      "refresh_token"
-    ],
-    "response_types": [
-      "code"
-    ],
+    "grant_types": ["authorization_code", "refresh_token"],
+    "response_types": ["code"],
     "token_endpoint_auth_method": "none",
     "scope": "openid offline_access profile email",
-    "redirect_uris": [
-      "http://localhost:3000/callback"
-    ]
+    "redirect_uris": ["http://localhost:3000/callback"]
   },
   {
     "client_id": "https://cimd.cerberauth.com/t/dart-spa-client.json",
@@ -206,22 +132,13 @@
     "description": "Dart Single Page Application with OpenID Connect.",
     "identifier": "dart-spa",
     "logo_uri": "https://cimd.cerberauth.com/logos/dart.svg",
-    "keywords": [
-      "javascript",
-      "dart"
-    ],
+    "keywords": ["javascript", "dart"],
     "application_type": "spa",
-    "grant_types": [
-      "authorization_code"
-    ],
-    "response_types": [
-      "code"
-    ],
+    "grant_types": ["authorization_code"],
+    "response_types": ["code"],
     "token_endpoint_auth_method": "none",
     "scope": "openid profile email",
-    "redirect_uris": [
-      "http://localhost:5173/callback"
-    ],
+    "redirect_uris": ["http://localhost:5173/callback"],
     "libraries": [
       {
         "name": "openid_client",
@@ -236,23 +153,13 @@
     "description": "Django Application with OpenID Connect.",
     "identifier": "django-app",
     "logo_uri": "https://cimd.cerberauth.com/logos/django.svg",
-    "keywords": [
-      "python",
-      "django"
-    ],
+    "keywords": ["python", "django"],
     "application_type": "web",
-    "grant_types": [
-      "authorization_code",
-      "refresh_token"
-    ],
-    "response_types": [
-      "code"
-    ],
+    "grant_types": ["authorization_code", "refresh_token"],
+    "response_types": ["code"],
     "token_endpoint_auth_method": "none",
     "scope": "openid offline_access profile email",
-    "redirect_uris": [
-      "http://localhost:3000/callback"
-    ],
+    "redirect_uris": ["http://localhost:3000/callback"],
     "libraries": [
       {
         "name": "mozilla-django-oidc",
@@ -267,23 +174,13 @@
     "description": "Echo Application with OpenID Connect.",
     "identifier": "golang-echo-app",
     "logo_uri": "https://cimd.cerberauth.com/logos/golang.svg",
-    "keywords": [
-      "go",
-      "echo"
-    ],
+    "keywords": ["go", "echo"],
     "application_type": "web",
-    "grant_types": [
-      "authorization_code",
-      "refresh_token"
-    ],
-    "response_types": [
-      "code"
-    ],
+    "grant_types": ["authorization_code", "refresh_token"],
+    "response_types": ["code"],
     "token_endpoint_auth_method": "none",
     "scope": "openid offline_access profile email",
-    "redirect_uris": [
-      "http://localhost:3000/callback"
-    ]
+    "redirect_uris": ["http://localhost:3000/callback"]
   },
   {
     "client_id": "https://cimd.cerberauth.com/t/elixir-app-client.json",
@@ -291,23 +188,13 @@
     "description": "Elixir Application with OpenID Connect.",
     "identifier": "elixir-app",
     "logo_uri": "https://cimd.cerberauth.com/logos/elixir.svg",
-    "keywords": [
-      "erlang",
-      "elixir"
-    ],
+    "keywords": ["erlang", "elixir"],
     "application_type": "web",
-    "grant_types": [
-      "authorization_code",
-      "refresh_token"
-    ],
-    "response_types": [
-      "code"
-    ],
+    "grant_types": ["authorization_code", "refresh_token"],
+    "response_types": ["code"],
     "token_endpoint_auth_method": "none",
     "scope": "openid offline_access profile email",
-    "redirect_uris": [
-      "http://localhost:3000/callback"
-    ]
+    "redirect_uris": ["http://localhost:3000/callback"]
   },
   {
     "client_id": "https://cimd.cerberauth.com/t/elysiajs-app-client.json",
@@ -315,24 +202,13 @@
     "description": "Elysia.js Application with OpenID Connect.",
     "identifier": "elysiajs-app",
     "logo_uri": "https://cimd.cerberauth.com/logos/elysia.svg",
-    "keywords": [
-      "javascript",
-      "typescript",
-      "elysia"
-    ],
+    "keywords": ["javascript", "typescript", "elysia"],
     "application_type": "web",
-    "grant_types": [
-      "authorization_code",
-      "refresh_token"
-    ],
-    "response_types": [
-      "code"
-    ],
+    "grant_types": ["authorization_code", "refresh_token"],
+    "response_types": ["code"],
     "token_endpoint_auth_method": "none",
     "scope": "openid offline_access profile email",
-    "redirect_uris": [
-      "http://localhost:3000/callback"
-    ]
+    "redirect_uris": ["http://localhost:3000/callback"]
   },
   {
     "client_id": "https://cimd.cerberauth.com/t/encorets-app-client.json",
@@ -340,24 +216,13 @@
     "description": "Encore.ts Application with OpenID Connect.",
     "identifier": "encorets-app",
     "logo_uri": "https://cimd.cerberauth.com/logos/encorets.svg",
-    "keywords": [
-      "javascript",
-      "typescript",
-      "encore"
-    ],
+    "keywords": ["javascript", "typescript", "encore"],
     "application_type": "web",
-    "grant_types": [
-      "authorization_code",
-      "refresh_token"
-    ],
-    "response_types": [
-      "code"
-    ],
+    "grant_types": ["authorization_code", "refresh_token"],
+    "response_types": ["code"],
     "token_endpoint_auth_method": "none",
     "scope": "openid offline_access profile email",
-    "redirect_uris": [
-      "http://localhost:3000/callback"
-    ]
+    "redirect_uris": ["http://localhost:3000/callback"]
   },
   {
     "client_id": "https://cimd.cerberauth.com/t/erlang-app-client.json",
@@ -365,22 +230,13 @@
     "description": "Erlang Application with OpenID Connect.",
     "identifier": "erlang-app",
     "logo_uri": "https://cimd.cerberauth.com/logos/erlang.svg",
-    "keywords": [
-      "erlang"
-    ],
+    "keywords": ["erlang"],
     "application_type": "web",
-    "grant_types": [
-      "authorization_code",
-      "refresh_token"
-    ],
-    "response_types": [
-      "code"
-    ],
+    "grant_types": ["authorization_code", "refresh_token"],
+    "response_types": ["code"],
     "token_endpoint_auth_method": "none",
     "scope": "openid offline_access profile email",
-    "redirect_uris": [
-      "http://localhost:3000/callback"
-    ]
+    "redirect_uris": ["http://localhost:3000/callback"]
   },
   {
     "client_id": "https://cimd.cerberauth.com/t/expressjs-app-client.json",
@@ -388,25 +244,13 @@
     "description": "Express.js Application with OpenID Connect.",
     "identifier": "expressjs-app",
     "logo_uri": "https://cimd.cerberauth.com/logos/expressjs.svg",
-    "keywords": [
-      "javascript",
-      "typescript",
-      "node.js",
-      "express.js"
-    ],
+    "keywords": ["javascript", "typescript", "node.js", "express.js"],
     "application_type": "web",
-    "grant_types": [
-      "authorization_code",
-      "refresh_token"
-    ],
-    "response_types": [
-      "code"
-    ],
+    "grant_types": ["authorization_code", "refresh_token"],
+    "response_types": ["code"],
     "token_endpoint_auth_method": "none",
     "scope": "openid offline_access profile email",
-    "redirect_uris": [
-      "http://localhost:3000/callback"
-    ]
+    "redirect_uris": ["http://localhost:3000/callback"]
   },
   {
     "client_id": "https://cimd.cerberauth.com/t/python-fastapi-app-client.json",
@@ -414,23 +258,13 @@
     "description": "FastAPI Application with OpenID Connect.",
     "identifier": "fastapi-app",
     "logo_uri": "https://cimd.cerberauth.com/logos/fastapi.svg",
-    "keywords": [
-      "python",
-      "FastAPI"
-    ],
+    "keywords": ["python", "FastAPI"],
     "application_type": "web",
-    "grant_types": [
-      "authorization_code",
-      "refresh_token"
-    ],
-    "response_types": [
-      "code"
-    ],
+    "grant_types": ["authorization_code", "refresh_token"],
+    "response_types": ["code"],
     "token_endpoint_auth_method": "none",
     "scope": "openid offline_access profile email",
-    "redirect_uris": [
-      "http://localhost:3000/callback"
-    ]
+    "redirect_uris": ["http://localhost:3000/callback"]
   },
   {
     "client_id": "https://cimd.cerberauth.com/t/fastify-app-client.json",
@@ -438,25 +272,13 @@
     "description": "Fastify Application with OpenID Connect.",
     "identifier": "fastify-app",
     "logo_uri": "https://cimd.cerberauth.com/logos/fastify.svg",
-    "keywords": [
-      "javascript",
-      "typescript",
-      "node.js",
-      "fastify"
-    ],
+    "keywords": ["javascript", "typescript", "node.js", "fastify"],
     "application_type": "web",
-    "grant_types": [
-      "authorization_code",
-      "refresh_token"
-    ],
-    "response_types": [
-      "code"
-    ],
+    "grant_types": ["authorization_code", "refresh_token"],
+    "response_types": ["code"],
     "token_endpoint_auth_method": "none",
     "scope": "openid offline_access profile email",
-    "redirect_uris": [
-      "http://localhost:3000/callback"
-    ]
+    "redirect_uris": ["http://localhost:3000/callback"]
   },
   {
     "client_id": "https://cimd.cerberauth.com/t/golang-fiber-app-client.json",
@@ -464,23 +286,13 @@
     "description": "Fiber Application with OpenID Connect.",
     "identifier": "golang-fiber-app",
     "logo_uri": "https://cimd.cerberauth.com/logos/golang.svg",
-    "keywords": [
-      "go",
-      "fiber"
-    ],
+    "keywords": ["go", "fiber"],
     "application_type": "web",
-    "grant_types": [
-      "authorization_code",
-      "refresh_token"
-    ],
-    "response_types": [
-      "code"
-    ],
+    "grant_types": ["authorization_code", "refresh_token"],
+    "response_types": ["code"],
     "token_endpoint_auth_method": "none",
     "scope": "openid offline_access profile email",
-    "redirect_uris": [
-      "http://localhost:3000/callback"
-    ]
+    "redirect_uris": ["http://localhost:3000/callback"]
   },
   {
     "client_id": "https://cimd.cerberauth.com/t/flutter-web-spa-client.json",
@@ -488,23 +300,13 @@
     "description": "Flutter (Web) Single Page Application with OpenID Connect.",
     "identifier": "flutter-web-spa",
     "logo_uri": "https://cimd.cerberauth.com/logos/flutter.svg",
-    "keywords": [
-      "javascript",
-      "dart",
-      "flutter"
-    ],
+    "keywords": ["javascript", "dart", "flutter"],
     "application_type": "spa",
-    "grant_types": [
-      "authorization_code"
-    ],
-    "response_types": [
-      "code"
-    ],
+    "grant_types": ["authorization_code"],
+    "response_types": ["code"],
     "token_endpoint_auth_method": "none",
     "scope": "openid profile email",
-    "redirect_uris": [
-      "http://localhost:5173/callback"
-    ],
+    "redirect_uris": ["http://localhost:5173/callback"],
     "libraries": [
       {
         "name": "openid_client",
@@ -519,23 +321,13 @@
     "description": "Gin web framework Application with OpenID Connect.",
     "identifier": "golang-gin-app",
     "logo_uri": "https://cimd.cerberauth.com/logos/golang.svg",
-    "keywords": [
-      "go",
-      "gin"
-    ],
+    "keywords": ["go", "gin"],
     "application_type": "web",
-    "grant_types": [
-      "authorization_code",
-      "refresh_token"
-    ],
-    "response_types": [
-      "code"
-    ],
+    "grant_types": ["authorization_code", "refresh_token"],
+    "response_types": ["code"],
     "token_endpoint_auth_method": "none",
     "scope": "openid offline_access profile email",
-    "redirect_uris": [
-      "http://localhost:3000/callback"
-    ]
+    "redirect_uris": ["http://localhost:3000/callback"]
   },
   {
     "client_id": "https://cimd.cerberauth.com/t/golang-app-client.json",
@@ -543,22 +335,13 @@
     "description": "Go Application with OpenID Connect.",
     "identifier": "golang-app",
     "logo_uri": "https://cimd.cerberauth.com/logos/golang.svg",
-    "keywords": [
-      "go"
-    ],
+    "keywords": ["go"],
     "application_type": "web",
-    "grant_types": [
-      "authorization_code",
-      "refresh_token"
-    ],
-    "response_types": [
-      "code"
-    ],
+    "grant_types": ["authorization_code", "refresh_token"],
+    "response_types": ["code"],
     "token_endpoint_auth_method": "none",
     "scope": "openid offline_access profile email",
-    "redirect_uris": [
-      "http://localhost:3000/callback"
-    ]
+    "redirect_uris": ["http://localhost:3000/callback"]
   },
   {
     "client_id": "https://cimd.cerberauth.com/t/hapi-app-client.json",
@@ -566,25 +349,13 @@
     "description": "Hapi Application with OpenID Connect.",
     "identifier": "hapi-app",
     "logo_uri": "https://cimd.cerberauth.com/logos/hapi.svg",
-    "keywords": [
-      "javascript",
-      "typescript",
-      "node.js",
-      "hapi"
-    ],
+    "keywords": ["javascript", "typescript", "node.js", "hapi"],
     "application_type": "web",
-    "grant_types": [
-      "authorization_code",
-      "refresh_token"
-    ],
-    "response_types": [
-      "code"
-    ],
+    "grant_types": ["authorization_code", "refresh_token"],
+    "response_types": ["code"],
     "token_endpoint_auth_method": "none",
     "scope": "openid offline_access profile email",
-    "redirect_uris": [
-      "http://localhost:3000/callback"
-    ]
+    "redirect_uris": ["http://localhost:3000/callback"]
   },
   {
     "client_id": "https://cimd.cerberauth.com/t/haskell-app-client.json",
@@ -592,22 +363,13 @@
     "description": "Haskell Application with OpenID Connect.",
     "identifier": "haskell-app",
     "logo_uri": "https://cimd.cerberauth.com/logos/haskell.svg",
-    "keywords": [
-      "haskell"
-    ],
+    "keywords": ["haskell"],
     "application_type": "web",
-    "grant_types": [
-      "authorization_code",
-      "refresh_token"
-    ],
-    "response_types": [
-      "code"
-    ],
+    "grant_types": ["authorization_code", "refresh_token"],
+    "response_types": ["code"],
     "token_endpoint_auth_method": "none",
     "scope": "openid offline_access profile email",
-    "redirect_uris": [
-      "http://localhost:3000/callback"
-    ]
+    "redirect_uris": ["http://localhost:3000/callback"]
   },
   {
     "client_id": "https://cimd.cerberauth.com/t/hono-app-client.json",
@@ -615,25 +377,13 @@
     "description": "Hono Application with OpenID Connect.",
     "identifier": "hono-app",
     "logo_uri": "https://cimd.cerberauth.com/logos/hono.svg",
-    "keywords": [
-      "javascript",
-      "typescript",
-      "hono",
-      "react"
-    ],
+    "keywords": ["javascript", "typescript", "hono", "react"],
     "application_type": "web",
-    "grant_types": [
-      "authorization_code",
-      "refresh_token"
-    ],
-    "response_types": [
-      "code"
-    ],
+    "grant_types": ["authorization_code", "refresh_token"],
+    "response_types": ["code"],
     "token_endpoint_auth_method": "none",
     "scope": "openid offline_access profile email",
-    "redirect_uris": [
-      "http://localhost:3000/callback"
-    ]
+    "redirect_uris": ["http://localhost:3000/callback"]
   },
   {
     "client_id": "https://cimd.cerberauth.com/t/java-web-app-client.json",
@@ -641,22 +391,13 @@
     "description": "Java Web Application with OpenID Connect.",
     "identifier": "java-web-app",
     "logo_uri": "https://cimd.cerberauth.com/logos/java.svg",
-    "keywords": [
-      "java"
-    ],
+    "keywords": ["java"],
     "application_type": "web",
-    "grant_types": [
-      "authorization_code",
-      "refresh_token"
-    ],
-    "response_types": [
-      "code"
-    ],
+    "grant_types": ["authorization_code", "refresh_token"],
+    "response_types": ["code"],
     "token_endpoint_auth_method": "none",
     "scope": "openid offline_access profile email",
-    "redirect_uris": [
-      "http://localhost:3000/callback"
-    ]
+    "redirect_uris": ["http://localhost:3000/callback"]
   },
   {
     "client_id": "https://cimd.cerberauth.com/t/java-jhipster-app-client.json",
@@ -664,23 +405,13 @@
     "description": "JHipster Application with OpenID Connect.",
     "identifier": "java-jhipster-app",
     "logo_uri": "https://cimd.cerberauth.com/logos/java-jhipster.svg",
-    "keywords": [
-      "java",
-      "jhipster"
-    ],
+    "keywords": ["java", "jhipster"],
     "application_type": "web",
-    "grant_types": [
-      "authorization_code",
-      "refresh_token"
-    ],
-    "response_types": [
-      "code"
-    ],
+    "grant_types": ["authorization_code", "refresh_token"],
+    "response_types": ["code"],
     "token_endpoint_auth_method": "none",
     "scope": "openid offline_access profile email",
-    "redirect_uris": [
-      "http://localhost:3000/callback"
-    ]
+    "redirect_uris": ["http://localhost:3000/callback"]
   },
   {
     "client_id": "https://cimd.cerberauth.com/t/koa-app-client.json",
@@ -688,25 +419,13 @@
     "description": "Koa Application with OpenID Connect.",
     "identifier": "koa-app",
     "logo_uri": "https://cimd.cerberauth.com/logos/nodejs.svg",
-    "keywords": [
-      "javascript",
-      "typescript",
-      "node.js",
-      "koa"
-    ],
+    "keywords": ["javascript", "typescript", "node.js", "koa"],
     "application_type": "web",
-    "grant_types": [
-      "authorization_code",
-      "refresh_token"
-    ],
-    "response_types": [
-      "code"
-    ],
+    "grant_types": ["authorization_code", "refresh_token"],
+    "response_types": ["code"],
     "token_endpoint_auth_method": "none",
     "scope": "openid offline_access profile email",
-    "redirect_uris": [
-      "http://localhost:3000/callback"
-    ]
+    "redirect_uris": ["http://localhost:3000/callback"]
   },
   {
     "client_id": "https://cimd.cerberauth.com/t/kotlin-web-app-client.json",
@@ -714,23 +433,13 @@
     "description": "Kotlin Web Application with OpenID Connect.",
     "identifier": "kotlin-web-app",
     "logo_uri": "https://cimd.cerberauth.com/logos/kotlin.svg",
-    "keywords": [
-      "java",
-      "kotlin"
-    ],
+    "keywords": ["java", "kotlin"],
     "application_type": "web",
-    "grant_types": [
-      "authorization_code",
-      "refresh_token"
-    ],
-    "response_types": [
-      "code"
-    ],
+    "grant_types": ["authorization_code", "refresh_token"],
+    "response_types": ["code"],
     "token_endpoint_auth_method": "none",
     "scope": "openid offline_access profile email",
-    "redirect_uris": [
-      "http://localhost:3000/callback"
-    ]
+    "redirect_uris": ["http://localhost:3000/callback"]
   },
   {
     "client_id": "https://cimd.cerberauth.com/t/kubectl-client.json",
@@ -738,22 +447,10 @@
     "description": "Kubernetes command-line tool with OpenID Connect (OIDC) authentication.",
     "identifier": "kubectl",
     "logo_uri": "https://cimd.cerberauth.com/logos/kubernetes.svg",
-    "keywords": [
-      "kubernetes",
-      "k8s",
-      "kubectl",
-      "containers",
-      "devops",
-      "cloud",
-      "cli"
-    ],
+    "keywords": ["kubernetes", "k8s", "kubectl", "containers", "devops", "cloud", "cli"],
     "application_type": "native",
-    "grant_types": [
-      "authorization_code"
-    ],
-    "response_types": [
-      "code"
-    ],
+    "grant_types": ["authorization_code"],
+    "response_types": ["code"],
     "token_endpoint_auth_method": "none",
     "scope": "openid profile email",
     "redirect_uris": [
@@ -774,23 +471,13 @@
     "description": "Laravel Application with OpenID Connect.",
     "identifier": "laravel-app",
     "logo_uri": "https://cimd.cerberauth.com/logos/laravel.svg",
-    "keywords": [
-      "php",
-      "laravel"
-    ],
+    "keywords": ["php", "laravel"],
     "application_type": "web",
-    "grant_types": [
-      "authorization_code",
-      "refresh_token"
-    ],
-    "response_types": [
-      "code"
-    ],
+    "grant_types": ["authorization_code", "refresh_token"],
+    "response_types": ["code"],
     "token_endpoint_auth_method": "none",
     "scope": "openid offline_access profile email",
-    "redirect_uris": [
-      "http://localhost:3000/callback"
-    ]
+    "redirect_uris": ["http://localhost:3000/callback"]
   },
   {
     "client_id": "https://cimd.cerberauth.com/t/lit-spa-client.json",
@@ -798,22 +485,13 @@
     "description": "Lit Single Page Application with OpenID Connect.",
     "identifier": "lit-spa",
     "logo_uri": "https://cimd.cerberauth.com/logos/lit.svg",
-    "keywords": [
-      "javascript",
-      "lit"
-    ],
+    "keywords": ["javascript", "lit"],
     "application_type": "spa",
-    "grant_types": [
-      "authorization_code"
-    ],
-    "response_types": [
-      "code"
-    ],
+    "grant_types": ["authorization_code"],
+    "response_types": ["code"],
     "token_endpoint_auth_method": "none",
     "scope": "openid profile email",
-    "redirect_uris": [
-      "http://localhost:5173/callback"
-    ]
+    "redirect_uris": ["http://localhost:5173/callback"]
   },
   {
     "client_id": "https://cimd.cerberauth.com/t/loopback-app-client.json",
@@ -821,25 +499,13 @@
     "description": "LoopBack Application with OpenID Connect.",
     "identifier": "loopback-app",
     "logo_uri": "https://cimd.cerberauth.com/logos/loopback.svg",
-    "keywords": [
-      "javascript",
-      "typescript",
-      "node.js",
-      "loopback"
-    ],
+    "keywords": ["javascript", "typescript", "node.js", "loopback"],
     "application_type": "web",
-    "grant_types": [
-      "authorization_code",
-      "refresh_token"
-    ],
-    "response_types": [
-      "code"
-    ],
+    "grant_types": ["authorization_code", "refresh_token"],
+    "response_types": ["code"],
     "token_endpoint_auth_method": "none",
     "scope": "openid offline_access profile email",
-    "redirect_uris": [
-      "http://localhost:3000/callback"
-    ]
+    "redirect_uris": ["http://localhost:3000/callback"]
   },
   {
     "client_id": "https://cimd.cerberauth.com/t/meteorjs-app-client.json",
@@ -847,25 +513,13 @@
     "description": "Meteor.js Application with OpenID Connect.",
     "identifier": "meteorjs-app",
     "logo_uri": "https://cimd.cerberauth.com/logos/meteorjs.svg",
-    "keywords": [
-      "javascript",
-      "typescript",
-      "node.js",
-      "meteor.js"
-    ],
+    "keywords": ["javascript", "typescript", "node.js", "meteor.js"],
     "application_type": "web",
-    "grant_types": [
-      "authorization_code",
-      "refresh_token"
-    ],
-    "response_types": [
-      "code"
-    ],
+    "grant_types": ["authorization_code", "refresh_token"],
+    "response_types": ["code"],
     "token_endpoint_auth_method": "none",
     "scope": "openid offline_access profile email",
-    "redirect_uris": [
-      "http://localhost:3000/callback"
-    ]
+    "redirect_uris": ["http://localhost:3000/callback"]
   },
   {
     "client_id": "https://cimd.cerberauth.com/t/nestjs-app-client.json",
@@ -873,27 +527,13 @@
     "description": "Nest.js Application with OpenID Connect.",
     "identifier": "nestjs-app",
     "logo_uri": "https://cimd.cerberauth.com/logos/nestjs.svg",
-    "keywords": [
-      "javascript",
-      "typescript",
-      "node.js",
-      "nest.js",
-      "express.js",
-      "fastify"
-    ],
+    "keywords": ["javascript", "typescript", "node.js", "nest.js", "express.js", "fastify"],
     "application_type": "web",
-    "grant_types": [
-      "authorization_code",
-      "refresh_token"
-    ],
-    "response_types": [
-      "code"
-    ],
+    "grant_types": ["authorization_code", "refresh_token"],
+    "response_types": ["code"],
     "token_endpoint_auth_method": "none",
     "scope": "openid offline_access profile email",
-    "redirect_uris": [
-      "http://localhost:3000/callback"
-    ],
+    "redirect_uris": ["http://localhost:3000/callback"],
     "libraries": [
       {
         "name": "openid-client",
@@ -908,24 +548,13 @@
     "description": "Next.js Application with OpenID Connect.",
     "identifier": "nextjs-app",
     "logo_uri": "https://cimd.cerberauth.com/logos/nextjs.svg",
-    "keywords": [
-      "javascript",
-      "react",
-      "next.js"
-    ],
+    "keywords": ["javascript", "react", "next.js"],
     "application_type": "web",
-    "grant_types": [
-      "authorization_code",
-      "refresh_token"
-    ],
-    "response_types": [
-      "code"
-    ],
+    "grant_types": ["authorization_code", "refresh_token"],
+    "response_types": ["code"],
     "token_endpoint_auth_method": "none",
     "scope": "openid offline_access profile email",
-    "redirect_uris": [
-      "https://cerberauth-nextjs-app-oidc.pages.dev/callback"
-    ],
+    "redirect_uris": ["https://cerberauth-nextjs-app-oidc.pages.dev/callback"],
     "client_uri": "https://cerberauth-nextjs-app-oidc.pages.dev/",
     "example": {
       "name": "Next.js App Example",
@@ -941,24 +570,13 @@
     "description": "Node.js Application with OpenID Connect.",
     "identifier": "nodejs-app",
     "logo_uri": "https://cimd.cerberauth.com/logos/nodejs.svg",
-    "keywords": [
-      "javascript",
-      "typescript",
-      "node.js"
-    ],
+    "keywords": ["javascript", "typescript", "node.js"],
     "application_type": "web",
-    "grant_types": [
-      "authorization_code",
-      "refresh_token"
-    ],
-    "response_types": [
-      "code"
-    ],
+    "grant_types": ["authorization_code", "refresh_token"],
+    "response_types": ["code"],
     "token_endpoint_auth_method": "none",
     "scope": "openid offline_access profile email",
-    "redirect_uris": [
-      "http://localhost:3000/callback"
-    ],
+    "redirect_uris": ["http://localhost:3000/callback"],
     "libraries": [
       {
         "name": "openid-client",
@@ -973,24 +591,13 @@
     "description": "Nuxt Application with OpenID Connect.",
     "identifier": "nuxt-app",
     "logo_uri": "https://cimd.cerberauth.com/logos/nuxt.svg",
-    "keywords": [
-      "javascript",
-      "vue",
-      "nuxt"
-    ],
+    "keywords": ["javascript", "vue", "nuxt"],
     "application_type": "web",
-    "grant_types": [
-      "authorization_code",
-      "refresh_token"
-    ],
-    "response_types": [
-      "code"
-    ],
+    "grant_types": ["authorization_code", "refresh_token"],
+    "response_types": ["code"],
     "token_endpoint_auth_method": "none",
     "scope": "openid offline_access profile email",
-    "redirect_uris": [
-      "http://localhost:3000/callback"
-    ]
+    "redirect_uris": ["http://localhost:3000/callback"]
   },
   {
     "client_id": "https://cimd.cerberauth.com/t/opentofu-client.json",
@@ -998,22 +605,10 @@
     "description": "OpenTofu open-source Infrastructure as Code (IaC) tool with OAuth 2.0.",
     "identifier": "opentofu",
     "logo_uri": "https://cimd.cerberauth.com/logos/opentofu.svg",
-    "keywords": [
-      "opentofu",
-      "tofu",
-      "iac",
-      "devops",
-      "infrastructure",
-      "cloud",
-      "cli"
-    ],
+    "keywords": ["opentofu", "tofu", "iac", "devops", "infrastructure", "cloud", "cli"],
     "application_type": "native",
-    "grant_types": [
-      "authorization_code"
-    ],
-    "response_types": [
-      "code"
-    ],
+    "grant_types": ["authorization_code"],
+    "response_types": ["code"],
     "token_endpoint_auth_method": "none",
     "scope": "openid profile email",
     "redirect_uris": [
@@ -1035,24 +630,13 @@
     "description": "Elixir Phoenix Application with OpenID Connect.",
     "identifier": "elixir-phoenix-app",
     "logo_uri": "https://cimd.cerberauth.com/logos/phoenix.svg",
-    "keywords": [
-      "erlang",
-      "elixir",
-      "phoenix"
-    ],
+    "keywords": ["erlang", "elixir", "phoenix"],
     "application_type": "web",
-    "grant_types": [
-      "authorization_code",
-      "refresh_token"
-    ],
-    "response_types": [
-      "code"
-    ],
+    "grant_types": ["authorization_code", "refresh_token"],
+    "response_types": ["code"],
     "token_endpoint_auth_method": "none",
     "scope": "openid offline_access profile email",
-    "redirect_uris": [
-      "http://localhost:3000/callback"
-    ]
+    "redirect_uris": ["http://localhost:3000/callback"]
   },
   {
     "client_id": "https://cimd.cerberauth.com/t/php-app-client.json",
@@ -1060,22 +644,13 @@
     "description": "PHP Application with OpenID Connect.",
     "identifier": "php-app",
     "logo_uri": "https://cimd.cerberauth.com/logos/php.svg",
-    "keywords": [
-      "php"
-    ],
+    "keywords": ["php"],
     "application_type": "web",
-    "grant_types": [
-      "authorization_code",
-      "refresh_token"
-    ],
-    "response_types": [
-      "code"
-    ],
+    "grant_types": ["authorization_code", "refresh_token"],
+    "response_types": ["code"],
     "token_endpoint_auth_method": "none",
     "scope": "openid offline_access profile email",
-    "redirect_uris": [
-      "http://localhost:3000/callback"
-    ]
+    "redirect_uris": ["http://localhost:3000/callback"]
   },
   {
     "client_id": "https://cimd.cerberauth.com/t/java-play-framework-app-client.json",
@@ -1083,23 +658,13 @@
     "description": "Play Framework Application with OpenID Connect.",
     "identifier": "java-play-framework-app",
     "logo_uri": "https://cimd.cerberauth.com/logos/java-play-framework.svg",
-    "keywords": [
-      "java",
-      "play framework"
-    ],
+    "keywords": ["java", "play framework"],
     "application_type": "web",
-    "grant_types": [
-      "authorization_code",
-      "refresh_token"
-    ],
-    "response_types": [
-      "code"
-    ],
+    "grant_types": ["authorization_code", "refresh_token"],
+    "response_types": ["code"],
     "token_endpoint_auth_method": "none",
     "scope": "openid offline_access profile email",
-    "redirect_uris": [
-      "http://localhost:3000/callback"
-    ]
+    "redirect_uris": ["http://localhost:3000/callback"]
   },
   {
     "client_id": "https://cimd.cerberauth.com/t/preact-spa-client.json",
@@ -1107,22 +672,13 @@
     "description": "Preact Single Page Application with OpenID Connect.",
     "identifier": "preact-spa",
     "logo_uri": "https://cimd.cerberauth.com/logos/preact.svg",
-    "keywords": [
-      "javascript",
-      "preact"
-    ],
+    "keywords": ["javascript", "preact"],
     "application_type": "spa",
-    "grant_types": [
-      "authorization_code"
-    ],
-    "response_types": [
-      "code"
-    ],
+    "grant_types": ["authorization_code"],
+    "response_types": ["code"],
     "token_endpoint_auth_method": "none",
     "scope": "openid profile email",
-    "redirect_uris": [
-      "http://localhost:5173/callback"
-    ]
+    "redirect_uris": ["http://localhost:5173/callback"]
   },
   {
     "client_id": "https://cimd.cerberauth.com/t/pulumi-client.json",
@@ -1130,24 +686,10 @@
     "description": "Pulumi Infrastructure as Code platform with OAuth 2.0 authentication.",
     "identifier": "pulumi",
     "logo_uri": "https://cimd.cerberauth.com/logos/pulumi.svg",
-    "keywords": [
-      "pulumi",
-      "iac",
-      "devops",
-      "infrastructure",
-      "cloud",
-      "cli",
-      "typescript",
-      "python",
-      "go"
-    ],
+    "keywords": ["pulumi", "iac", "devops", "infrastructure", "cloud", "cli", "typescript", "python", "go"],
     "application_type": "native",
-    "grant_types": [
-      "authorization_code"
-    ],
-    "response_types": [
-      "code"
-    ],
+    "grant_types": ["authorization_code"],
+    "response_types": ["code"],
     "token_endpoint_auth_method": "none",
     "scope": "openid profile email",
     "redirect_uris": [
@@ -1168,22 +710,13 @@
     "description": "Python Application with OpenID Connect.",
     "identifier": "python-app",
     "logo_uri": "https://cimd.cerberauth.com/logos/python.svg",
-    "keywords": [
-      "python"
-    ],
+    "keywords": ["python"],
     "application_type": "web",
-    "grant_types": [
-      "authorization_code",
-      "refresh_token"
-    ],
-    "response_types": [
-      "code"
-    ],
+    "grant_types": ["authorization_code", "refresh_token"],
+    "response_types": ["code"],
     "token_endpoint_auth_method": "none",
     "scope": "openid offline_access profile email",
-    "redirect_uris": [
-      "http://localhost:3000/callback"
-    ]
+    "redirect_uris": ["http://localhost:3000/callback"]
   },
   {
     "client_id": "https://cimd.cerberauth.com/t/python-flask-app-client.json",
@@ -1191,23 +724,13 @@
     "description": "Python Flask Application with OpenID Connect.",
     "identifier": "flask-app",
     "logo_uri": "https://cimd.cerberauth.com/logos/flask.svg",
-    "keywords": [
-      "python",
-      "flask"
-    ],
+    "keywords": ["python", "flask"],
     "application_type": "web",
-    "grant_types": [
-      "authorization_code",
-      "refresh_token"
-    ],
-    "response_types": [
-      "code"
-    ],
+    "grant_types": ["authorization_code", "refresh_token"],
+    "response_types": ["code"],
     "token_endpoint_auth_method": "none",
     "scope": "openid offline_access profile email",
-    "redirect_uris": [
-      "http://localhost:3000/callback"
-    ]
+    "redirect_uris": ["http://localhost:3000/callback"]
   },
   {
     "client_id": "https://cimd.cerberauth.com/t/python-flet-app-client.json",
@@ -1215,23 +738,13 @@
     "description": "Flet Application with OpenID Connect.",
     "identifier": "flet-app",
     "logo_uri": "https://cimd.cerberauth.com/logos/flet.svg",
-    "keywords": [
-      "python",
-      "flet"
-    ],
+    "keywords": ["python", "flet"],
     "application_type": "web",
-    "grant_types": [
-      "authorization_code",
-      "refresh_token"
-    ],
-    "response_types": [
-      "code"
-    ],
+    "grant_types": ["authorization_code", "refresh_token"],
+    "response_types": ["code"],
     "token_endpoint_auth_method": "none",
     "scope": "openid offline_access profile email",
-    "redirect_uris": [
-      "http://localhost:3000/callback"
-    ]
+    "redirect_uris": ["http://localhost:3000/callback"]
   },
   {
     "client_id": "https://cimd.cerberauth.com/t/python-starlette-app-client.json",
@@ -1239,23 +752,13 @@
     "description": "Starlette Application with OpenID Connect.",
     "identifier": "starlette-app",
     "logo_uri": "https://cimd.cerberauth.com/logos/starlette.svg",
-    "keywords": [
-      "python",
-      "starlette"
-    ],
+    "keywords": ["python", "starlette"],
     "application_type": "web",
-    "grant_types": [
-      "authorization_code",
-      "refresh_token"
-    ],
-    "response_types": [
-      "code"
-    ],
+    "grant_types": ["authorization_code", "refresh_token"],
+    "response_types": ["code"],
     "token_endpoint_auth_method": "none",
     "scope": "openid offline_access profile email",
-    "redirect_uris": [
-      "http://localhost:3000/callback"
-    ]
+    "redirect_uris": ["http://localhost:3000/callback"]
   },
   {
     "client_id": "https://cimd.cerberauth.com/t/quarkus-app-client.json",
@@ -1263,23 +766,13 @@
     "description": "Quarkus Application with OpenID Connect.",
     "identifier": "quarkus-app",
     "logo_uri": "https://cimd.cerberauth.com/logos/quarkus.svg",
-    "keywords": [
-      "java",
-      "quarkus"
-    ],
+    "keywords": ["java", "quarkus"],
     "application_type": "web",
-    "grant_types": [
-      "authorization_code",
-      "refresh_token"
-    ],
-    "response_types": [
-      "code"
-    ],
+    "grant_types": ["authorization_code", "refresh_token"],
+    "response_types": ["code"],
     "token_endpoint_auth_method": "none",
     "scope": "openid offline_access profile email",
-    "redirect_uris": [
-      "http://localhost:3000/callback"
-    ]
+    "redirect_uris": ["http://localhost:3000/callback"]
   },
   {
     "client_id": "https://cimd.cerberauth.com/t/qwik-spa-client.json",
@@ -1287,22 +780,13 @@
     "description": "Qwik Single Page Application with OpenID Connect.",
     "identifier": "qwik-spa",
     "logo_uri": "https://cimd.cerberauth.com/logos/qwik.svg",
-    "keywords": [
-      "javascript",
-      "qwik"
-    ],
+    "keywords": ["javascript", "qwik"],
     "application_type": "spa",
-    "grant_types": [
-      "authorization_code"
-    ],
-    "response_types": [
-      "code"
-    ],
+    "grant_types": ["authorization_code"],
+    "response_types": ["code"],
     "token_endpoint_auth_method": "none",
     "scope": "openid profile email",
-    "redirect_uris": [
-      "http://localhost:5173/callback"
-    ]
+    "redirect_uris": ["http://localhost:5173/callback"]
   },
   {
     "client_id": "https://cimd.cerberauth.com/t/react-spa-client.json",
@@ -1310,22 +794,13 @@
     "description": "React Single Page Application with OpenID Connect.",
     "identifier": "react-spa",
     "logo_uri": "https://cimd.cerberauth.com/logos/react.svg",
-    "keywords": [
-      "javascript",
-      "react"
-    ],
+    "keywords": ["javascript", "react"],
     "application_type": "spa",
-    "grant_types": [
-      "authorization_code"
-    ],
-    "response_types": [
-      "code"
-    ],
+    "grant_types": ["authorization_code"],
+    "response_types": ["code"],
     "token_endpoint_auth_method": "none",
     "scope": "openid profile email",
-    "redirect_uris": [
-      "https://cerberauth-react-spa-oidc.pages.dev/callback"
-    ],
+    "redirect_uris": ["https://cerberauth-react-spa-oidc.pages.dev/callback"],
     "client_uri": "https://cerberauth-react-spa-oidc.pages.dev/",
     "example": {
       "name": "React SPA Example",
@@ -1341,24 +816,13 @@
     "description": "Remix Application with OpenID Connect.",
     "identifier": "remix-app",
     "logo_uri": "https://cimd.cerberauth.com/logos/remix.svg",
-    "keywords": [
-      "javascript",
-      "react",
-      "remix"
-    ],
+    "keywords": ["javascript", "react", "remix"],
     "application_type": "web",
-    "grant_types": [
-      "authorization_code",
-      "refresh_token"
-    ],
-    "response_types": [
-      "code"
-    ],
+    "grant_types": ["authorization_code", "refresh_token"],
+    "response_types": ["code"],
     "token_endpoint_auth_method": "none",
     "scope": "openid offline_access profile email",
-    "redirect_uris": [
-      "http://localhost:3000/callback"
-    ]
+    "redirect_uris": ["http://localhost:3000/callback"]
   },
   {
     "client_id": "https://cimd.cerberauth.com/t/ruby-app-client.json",
@@ -1366,22 +830,13 @@
     "description": "Ruby Application with OpenID Connect.",
     "identifier": "ruby-app",
     "logo_uri": "https://cimd.cerberauth.com/logos/ruby.svg",
-    "keywords": [
-      "ruby"
-    ],
+    "keywords": ["ruby"],
     "application_type": "web",
-    "grant_types": [
-      "authorization_code",
-      "refresh_token"
-    ],
-    "response_types": [
-      "code"
-    ],
+    "grant_types": ["authorization_code", "refresh_token"],
+    "response_types": ["code"],
     "token_endpoint_auth_method": "none",
     "scope": "openid offline_access profile email",
-    "redirect_uris": [
-      "http://localhost:3000/callback"
-    ]
+    "redirect_uris": ["http://localhost:3000/callback"]
   },
   {
     "client_id": "https://cimd.cerberauth.com/t/ruby-rails-app-client.json",
@@ -1389,23 +844,13 @@
     "description": "Ruby on Rails Application with OpenID Connect.",
     "identifier": "ruby-rails-app",
     "logo_uri": "https://cimd.cerberauth.com/logos/rails.svg",
-    "keywords": [
-      "ruby",
-      "rails"
-    ],
+    "keywords": ["ruby", "rails"],
     "application_type": "web",
-    "grant_types": [
-      "authorization_code",
-      "refresh_token"
-    ],
-    "response_types": [
-      "code"
-    ],
+    "grant_types": ["authorization_code", "refresh_token"],
+    "response_types": ["code"],
     "token_endpoint_auth_method": "none",
     "scope": "openid offline_access profile email",
-    "redirect_uris": [
-      "http://localhost:3000/callback"
-    ],
+    "redirect_uris": ["http://localhost:3000/callback"],
     "libraries": [
       {
         "name": "omniauth-openid-connect",
@@ -1420,22 +865,13 @@
     "description": "Rust actix application with OpenID Connect.",
     "identifier": "rust-actix-app",
     "logo_uri": "https://cimd.cerberauth.com/logos/rust.svg",
-    "keywords": [
-      "rust"
-    ],
+    "keywords": ["rust"],
     "application_type": "web",
-    "grant_types": [
-      "authorization_code",
-      "refresh_token"
-    ],
-    "response_types": [
-      "code"
-    ],
+    "grant_types": ["authorization_code", "refresh_token"],
+    "response_types": ["code"],
     "token_endpoint_auth_method": "none",
     "scope": "openid offline_access profile email",
-    "redirect_uris": [
-      "http://localhost:3000/callback"
-    ]
+    "redirect_uris": ["http://localhost:3000/callback"]
   },
   {
     "client_id": "https://cimd.cerberauth.com/t/rust-app-client.json",
@@ -1443,22 +879,13 @@
     "description": "Rust Application with OpenID Connect.",
     "identifier": "rust-app",
     "logo_uri": "https://cimd.cerberauth.com/logos/rust.svg",
-    "keywords": [
-      "rust"
-    ],
+    "keywords": ["rust"],
     "application_type": "web",
-    "grant_types": [
-      "authorization_code",
-      "refresh_token"
-    ],
-    "response_types": [
-      "code"
-    ],
+    "grant_types": ["authorization_code", "refresh_token"],
+    "response_types": ["code"],
     "token_endpoint_auth_method": "none",
     "scope": "openid offline_access profile email",
-    "redirect_uris": [
-      "http://localhost:3000/callback"
-    ]
+    "redirect_uris": ["http://localhost:3000/callback"]
   },
   {
     "client_id": "https://cimd.cerberauth.com/t/rust-axum-app-client.json",
@@ -1466,22 +893,13 @@
     "description": "Rust axum application with OpenID Connect.",
     "identifier": "rust-axum-app",
     "logo_uri": "https://cimd.cerberauth.com/logos/rust.svg",
-    "keywords": [
-      "rust"
-    ],
+    "keywords": ["rust"],
     "application_type": "web",
-    "grant_types": [
-      "authorization_code",
-      "refresh_token"
-    ],
-    "response_types": [
-      "code"
-    ],
+    "grant_types": ["authorization_code", "refresh_token"],
+    "response_types": ["code"],
     "token_endpoint_auth_method": "none",
     "scope": "openid offline_access profile email",
-    "redirect_uris": [
-      "http://localhost:3000/callback"
-    ]
+    "redirect_uris": ["http://localhost:3000/callback"]
   },
   {
     "client_id": "https://cimd.cerberauth.com/t/rust-rocket-app-client.json",
@@ -1489,22 +907,13 @@
     "description": "Rust Rocket Application with OpenID Connect.",
     "identifier": "rust-rocket-app",
     "logo_uri": "https://cimd.cerberauth.com/logos/rust.svg",
-    "keywords": [
-      "rust"
-    ],
+    "keywords": ["rust"],
     "application_type": "web",
-    "grant_types": [
-      "authorization_code",
-      "refresh_token"
-    ],
-    "response_types": [
-      "code"
-    ],
+    "grant_types": ["authorization_code", "refresh_token"],
+    "response_types": ["code"],
     "token_endpoint_auth_method": "none",
     "scope": "openid offline_access profile email",
-    "redirect_uris": [
-      "http://localhost:3000/callback"
-    ]
+    "redirect_uris": ["http://localhost:3000/callback"]
   },
   {
     "client_id": "https://cimd.cerberauth.com/t/sailsjs-app-client.json",
@@ -1512,25 +921,13 @@
     "description": "Sails.js Application with OpenID Connect.",
     "identifier": "sailsjs-app",
     "logo_uri": "https://cimd.cerberauth.com/logos/sailsjs.svg",
-    "keywords": [
-      "javascript",
-      "typescript",
-      "node.js",
-      "sails.js"
-    ],
+    "keywords": ["javascript", "typescript", "node.js", "sails.js"],
     "application_type": "web",
-    "grant_types": [
-      "authorization_code",
-      "refresh_token"
-    ],
-    "response_types": [
-      "code"
-    ],
+    "grant_types": ["authorization_code", "refresh_token"],
+    "response_types": ["code"],
     "token_endpoint_auth_method": "none",
     "scope": "openid offline_access profile email",
-    "redirect_uris": [
-      "http://localhost:3000/callback"
-    ]
+    "redirect_uris": ["http://localhost:3000/callback"]
   },
   {
     "client_id": "https://cimd.cerberauth.com/t/scala-app-client.json",
@@ -1538,23 +935,13 @@
     "description": "Scala Application with OpenID Connect.",
     "identifier": "scala-app",
     "logo_uri": "https://cimd.cerberauth.com/logos/scala.svg",
-    "keywords": [
-      "java",
-      "scala"
-    ],
+    "keywords": ["java", "scala"],
     "application_type": "web",
-    "grant_types": [
-      "authorization_code",
-      "refresh_token"
-    ],
-    "response_types": [
-      "code"
-    ],
+    "grant_types": ["authorization_code", "refresh_token"],
+    "response_types": ["code"],
     "token_endpoint_auth_method": "none",
     "scope": "openid offline_access profile email",
-    "redirect_uris": [
-      "http://localhost:3000/callback"
-    ]
+    "redirect_uris": ["http://localhost:3000/callback"]
   },
   {
     "client_id": "https://cimd.cerberauth.com/t/sinatra-app-client.json",
@@ -1562,23 +949,13 @@
     "description": "Sinatra Application with OpenID Connect.",
     "identifier": "sinatra-app",
     "logo_uri": "https://cimd.cerberauth.com/logos/ruby.svg",
-    "keywords": [
-      "ruby",
-      "sinatra"
-    ],
+    "keywords": ["ruby", "sinatra"],
     "application_type": "web",
-    "grant_types": [
-      "authorization_code",
-      "refresh_token"
-    ],
-    "response_types": [
-      "code"
-    ],
+    "grant_types": ["authorization_code", "refresh_token"],
+    "response_types": ["code"],
     "token_endpoint_auth_method": "none",
     "scope": "openid offline_access profile email",
-    "redirect_uris": [
-      "http://localhost:3000/callback"
-    ],
+    "redirect_uris": ["http://localhost:3000/callback"],
     "libraries": [
       {
         "name": "omniauth-openid-connect",
@@ -1593,43 +970,26 @@
     "description": "Solid Single Page Application with OpenID Connect.",
     "identifier": "solid-spa",
     "logo_uri": "https://cimd.cerberauth.com/logos/solid.svg",
-    "keywords": [
-      "javascript",
-      "solid"
-    ],
+    "keywords": ["javascript", "solid"],
     "application_type": "spa",
-    "grant_types": [
-      "authorization_code"
-    ],
-    "response_types": [
-      "code"
-    ],
+    "grant_types": ["authorization_code"],
+    "response_types": ["code"],
     "token_endpoint_auth_method": "none",
     "scope": "openid profile email",
-    "redirect_uris": [
-      "http://localhost:5173/callback"
-    ]
+    "redirect_uris": ["http://localhost:5173/callback"]
   },
   {
     "client_id": "https://cimd.cerberauth.com/t/spa-client.json",
     "client_name": "SPA",
     "description": "Single Page Application with OpenID Connect.",
     "identifier": "spa",
-    "keywords": [
-      "javascript"
-    ],
+    "keywords": ["javascript"],
     "application_type": "spa",
-    "grant_types": [
-      "authorization_code"
-    ],
-    "response_types": [
-      "code"
-    ],
+    "grant_types": ["authorization_code"],
+    "response_types": ["code"],
     "token_endpoint_auth_method": "none",
     "scope": "openid profile email",
-    "redirect_uris": [
-      "http://localhost:5173/callback"
-    ]
+    "redirect_uris": ["http://localhost:5173/callback"]
   },
   {
     "client_id": "https://cimd.cerberauth.com/t/java-spring-app-client.json",
@@ -1637,24 +997,13 @@
     "description": "Spring Boot Application with OpenID Connect.",
     "identifier": "java-spring-app",
     "logo_uri": "https://cimd.cerberauth.com/logos/java-spring-boot.svg",
-    "keywords": [
-      "java",
-      "spring",
-      "spring boot"
-    ],
+    "keywords": ["java", "spring", "spring boot"],
     "application_type": "web",
-    "grant_types": [
-      "authorization_code",
-      "refresh_token"
-    ],
-    "response_types": [
-      "code"
-    ],
+    "grant_types": ["authorization_code", "refresh_token"],
+    "response_types": ["code"],
     "token_endpoint_auth_method": "none",
     "scope": "openid offline_access profile email",
-    "redirect_uris": [
-      "http://localhost:3000/callback"
-    ]
+    "redirect_uris": ["http://localhost:3000/callback"]
   },
   {
     "client_id": "https://cimd.cerberauth.com/t/java-struts-app-client.json",
@@ -1662,23 +1011,13 @@
     "description": "Struts Application with OpenID Connect.",
     "identifier": "java-struts-app",
     "logo_uri": "https://cimd.cerberauth.com/logos/java-struts.svg",
-    "keywords": [
-      "java",
-      "struts"
-    ],
+    "keywords": ["java", "struts"],
     "application_type": "web",
-    "grant_types": [
-      "authorization_code",
-      "refresh_token"
-    ],
-    "response_types": [
-      "code"
-    ],
+    "grant_types": ["authorization_code", "refresh_token"],
+    "response_types": ["code"],
     "token_endpoint_auth_method": "none",
     "scope": "openid offline_access profile email",
-    "redirect_uris": [
-      "http://localhost:3000/callback"
-    ]
+    "redirect_uris": ["http://localhost:3000/callback"]
   },
   {
     "client_id": "https://cimd.cerberauth.com/t/svelte-spa-client.json",
@@ -1686,22 +1025,13 @@
     "description": "Svelte Single Page Application with OpenID Connect.",
     "identifier": "svelte-spa",
     "logo_uri": "https://cimd.cerberauth.com/logos/svelte.svg",
-    "keywords": [
-      "javascript",
-      "svelte"
-    ],
+    "keywords": ["javascript", "svelte"],
     "application_type": "spa",
-    "grant_types": [
-      "authorization_code"
-    ],
-    "response_types": [
-      "code"
-    ],
+    "grant_types": ["authorization_code"],
+    "response_types": ["code"],
     "token_endpoint_auth_method": "none",
     "scope": "openid profile email",
-    "redirect_uris": [
-      "http://localhost:5173/callback"
-    ]
+    "redirect_uris": ["http://localhost:5173/callback"]
   },
   {
     "client_id": "https://cimd.cerberauth.com/t/swift-vapor-web-app-client.json",
@@ -1709,23 +1039,13 @@
     "description": "Swift Vapor Web Application with OpenID Connect.",
     "identifier": "swift-vapor-web-app",
     "logo_uri": "https://cimd.cerberauth.com/logos/vapor.svg",
-    "keywords": [
-      "swift",
-      "vapor"
-    ],
+    "keywords": ["swift", "vapor"],
     "application_type": "web",
-    "grant_types": [
-      "authorization_code",
-      "refresh_token"
-    ],
-    "response_types": [
-      "code"
-    ],
+    "grant_types": ["authorization_code", "refresh_token"],
+    "response_types": ["code"],
     "token_endpoint_auth_method": "none",
     "scope": "openid offline_access profile email",
-    "redirect_uris": [
-      "http://localhost:3000/callback"
-    ]
+    "redirect_uris": ["http://localhost:3000/callback"]
   },
   {
     "client_id": "https://cimd.cerberauth.com/t/swift-web-app-client.json",
@@ -1733,22 +1053,13 @@
     "description": "Swift Web Application with OpenID Connect.",
     "identifier": "swift-web-app",
     "logo_uri": "https://cimd.cerberauth.com/logos/swift.svg",
-    "keywords": [
-      "swift"
-    ],
+    "keywords": ["swift"],
     "application_type": "web",
-    "grant_types": [
-      "authorization_code",
-      "refresh_token"
-    ],
-    "response_types": [
-      "code"
-    ],
+    "grant_types": ["authorization_code", "refresh_token"],
+    "response_types": ["code"],
     "token_endpoint_auth_method": "none",
     "scope": "openid offline_access profile email",
-    "redirect_uris": [
-      "http://localhost:3000/callback"
-    ]
+    "redirect_uris": ["http://localhost:3000/callback"]
   },
   {
     "client_id": "https://cimd.cerberauth.com/t/symfony-app-client.json",
@@ -1756,23 +1067,27 @@
     "description": "Symfony Application with OpenID Connect.",
     "identifier": "symfony-app",
     "logo_uri": "https://cimd.cerberauth.com/logos/symfony.svg",
-    "keywords": [
-      "php",
-      "symfony"
-    ],
+    "keywords": ["php", "symfony"],
     "application_type": "web",
-    "grant_types": [
-      "authorization_code",
-      "refresh_token"
-    ],
-    "response_types": [
-      "code"
-    ],
+    "grant_types": ["authorization_code", "refresh_token"],
+    "response_types": ["code"],
     "token_endpoint_auth_method": "none",
     "scope": "openid offline_access profile email",
-    "redirect_uris": [
-      "http://localhost:3000/callback"
-    ]
+    "redirect_uris": ["http://localhost:3000/callback"]
+  },
+  {
+    "client_id": "https://cimd.cerberauth.com/t/tanstack-start-app-client.json",
+    "client_name": "TanStack Start App",
+    "description": "TanStack Start Application with OpenID Connect.",
+    "identifier": "tanstack-start-app",
+    "logo_uri": "https://cimd.cerberauth.com/logos/tanstack-start.svg",
+    "keywords": ["javascript", "react", "tanstack"],
+    "application_type": "web",
+    "grant_types": ["authorization_code", "refresh_token"],
+    "response_types": ["code"],
+    "token_endpoint_auth_method": "none",
+    "scope": "openid offline_access profile email",
+    "redirect_uris": ["http://localhost:3000/callback"]
   },
   {
     "client_id": "https://cimd.cerberauth.com/t/terraform-client.json",
@@ -1780,22 +1095,10 @@
     "description": "HashiCorp Terraform Infrastructure as Code (IaC) CLI with OAuth 2.0.",
     "identifier": "terraform",
     "logo_uri": "https://cimd.cerberauth.com/logos/terraform.svg",
-    "keywords": [
-      "terraform",
-      "iac",
-      "devops",
-      "hashicorp",
-      "infrastructure",
-      "cloud",
-      "cli"
-    ],
+    "keywords": ["terraform", "iac", "devops", "hashicorp", "infrastructure", "cloud", "cli"],
     "application_type": "native",
-    "grant_types": [
-      "authorization_code"
-    ],
-    "response_types": [
-      "code"
-    ],
+    "grant_types": ["authorization_code"],
+    "response_types": ["code"],
     "token_endpoint_auth_method": "none",
     "scope": "openid profile email",
     "redirect_uris": [
@@ -1817,23 +1120,13 @@
     "description": "Vaadin Application with OpenID Connect.",
     "identifier": "java-vaadin-app",
     "logo_uri": "https://cimd.cerberauth.com/logos/java-vaadin.svg",
-    "keywords": [
-      "java",
-      "vaadin"
-    ],
+    "keywords": ["java", "vaadin"],
     "application_type": "web",
-    "grant_types": [
-      "authorization_code",
-      "refresh_token"
-    ],
-    "response_types": [
-      "code"
-    ],
+    "grant_types": ["authorization_code", "refresh_token"],
+    "response_types": ["code"],
     "token_endpoint_auth_method": "none",
     "scope": "openid offline_access profile email",
-    "redirect_uris": [
-      "http://localhost:3000/callback"
-    ]
+    "redirect_uris": ["http://localhost:3000/callback"]
   },
   {
     "client_id": "https://cimd.cerberauth.com/t/vue-spa-client.json",
@@ -1841,22 +1134,13 @@
     "description": "Vue Single Page Application with OpenID Connect.",
     "identifier": "vue-spa",
     "logo_uri": "https://cimd.cerberauth.com/logos/vue.svg",
-    "keywords": [
-      "javascript",
-      "vue"
-    ],
+    "keywords": ["javascript", "vue"],
     "application_type": "spa",
-    "grant_types": [
-      "authorization_code"
-    ],
-    "response_types": [
-      "code"
-    ],
+    "grant_types": ["authorization_code"],
+    "response_types": ["code"],
     "token_endpoint_auth_method": "none",
     "scope": "openid profile email",
-    "redirect_uris": [
-      "https://cerberauth-vue-spa-oidc.pages.dev/callback"
-    ],
+    "redirect_uris": ["https://cerberauth-vue-spa-oidc.pages.dev/callback"],
     "client_uri": "https://cerberauth-vue-spa-oidc.pages.dev/",
     "example": {
       "name": "Vue SPA Example",
@@ -1872,24 +1156,13 @@
     "description": "Waku Application with OpenID Connect.",
     "identifier": "waku-app",
     "logo_uri": "https://cimd.cerberauth.com/logos/waku.svg",
-    "keywords": [
-      "javascript",
-      "react",
-      "waku"
-    ],
+    "keywords": ["javascript", "react", "waku"],
     "application_type": "web",
-    "grant_types": [
-      "authorization_code",
-      "refresh_token"
-    ],
-    "response_types": [
-      "code"
-    ],
+    "grant_types": ["authorization_code", "refresh_token"],
+    "response_types": ["code"],
     "token_endpoint_auth_method": "none",
     "scope": "openid offline_access profile email",
-    "redirect_uris": [
-      "http://localhost:3000/callback"
-    ]
+    "redirect_uris": ["http://localhost:3000/callback"]
   },
   {
     "client_id": "https://cimd.cerberauth.com/t/web-app-client.json",
@@ -1897,18 +1170,11 @@
     "description": "Web Application (Server Side Rendered) with OpenID Connect. Sometimes called a Multi-Page Application or Regular Web Application.",
     "identifier": "web-app",
     "application_type": "web",
-    "grant_types": [
-      "authorization_code",
-      "refresh_token"
-    ],
-    "response_types": [
-      "code"
-    ],
+    "grant_types": ["authorization_code", "refresh_token"],
+    "response_types": ["code"],
     "token_endpoint_auth_method": "none",
     "scope": "openid offline_access profile email",
-    "redirect_uris": [
-      "http://localhost:3000/callback"
-    ]
+    "redirect_uris": ["http://localhost:3000/callback"]
   },
   {
     "client_id": "https://cimd.cerberauth.com/t/windev-app-client.json",
@@ -1916,23 +1182,13 @@
     "description": "WinDev / WebDev Applications with OpenID Connect.",
     "identifier": "windev-webdev-app",
     "logo_uri": "https://cimd.cerberauth.com/logos/pc-soft.svg",
-    "keywords": [
-      "windev",
-      "webdev"
-    ],
+    "keywords": ["windev", "webdev"],
     "application_type": "web",
-    "grant_types": [
-      "authorization_code",
-      "refresh_token"
-    ],
-    "response_types": [
-      "code"
-    ],
+    "grant_types": ["authorization_code", "refresh_token"],
+    "response_types": ["code"],
     "token_endpoint_auth_method": "none",
     "scope": "openid offline_access profile email",
-    "redirect_uris": [
-      "http://localhost:3000/callback"
-    ]
+    "redirect_uris": ["http://localhost:3000/callback"]
   },
   {
     "client_id": "https://cimd.cerberauth.com/t/yii-app-client.json",
@@ -1940,24 +1196,13 @@
     "description": "Yii3 Application with OpenID Connect.",
     "identifier": "yii-app",
     "logo_uri": "https://cimd.cerberauth.com/logos/yii3.svg",
-    "keywords": [
-      "php",
-      "yii",
-      "yii3"
-    ],
+    "keywords": ["php", "yii", "yii3"],
     "application_type": "web",
-    "grant_types": [
-      "authorization_code",
-      "refresh_token"
-    ],
-    "response_types": [
-      "code"
-    ],
+    "grant_types": ["authorization_code", "refresh_token"],
+    "response_types": ["code"],
     "token_endpoint_auth_method": "none",
     "scope": "openid offline_access profile email",
-    "redirect_uris": [
-      "http://localhost:3000/callback"
-    ]
+    "redirect_uris": ["http://localhost:3000/callback"]
   },
   {
     "client_id": "https://cimd.cerberauth.com/t/zend-framework-app-client.json",
@@ -1965,23 +1210,12 @@
     "description": "Zend Framework Application with OpenID Connect.",
     "identifier": "zend-framework-app",
     "logo_uri": "https://cimd.cerberauth.com/logos/zend-framework.svg",
-    "keywords": [
-      "php",
-      "zend-framework",
-      "zf"
-    ],
+    "keywords": ["php", "zend-framework", "zf"],
     "application_type": "web",
-    "grant_types": [
-      "authorization_code",
-      "refresh_token"
-    ],
-    "response_types": [
-      "code"
-    ],
+    "grant_types": ["authorization_code", "refresh_token"],
+    "response_types": ["code"],
     "token_endpoint_auth_method": "none",
     "scope": "openid offline_access profile email",
-    "redirect_uris": [
-      "http://localhost:3000/callback"
-    ]
+    "redirect_uris": ["http://localhost:3000/callback"]
   }
 ]

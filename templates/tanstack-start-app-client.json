@@ -1,0 +1,14 @@
+{
+  "client_id": "https://cimd.cerberauth.com/t/tanstack-start-app-client.json",
+  "client_name": "TanStack Start App",
+  "description": "TanStack Start Application with OpenID Connect.",
+  "identifier": "tanstack-start-app",
+  "logo_uri": "https://cimd.cerberauth.com/logos/tanstack-start.svg",
+  "keywords": ["javascript", "react", "tanstack"],
+  "application_type": "web",
+  "grant_types": ["authorization_code", "refresh_token"],
+  "response_types": ["code"],
+  "token_endpoint_auth_method": "none",
+  "scope": "openid offline_access profile email",
+  "redirect_uris": ["http://localhost:3000/callback"]
+}
