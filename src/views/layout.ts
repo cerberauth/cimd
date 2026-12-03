@@ -39,6 +39,7 @@ export function layout(title: string, body: string, description?: string, url?: 
   <meta name="twitter:description" content="${escapeHtml(desc)}" />
   <link rel="canonical" href="${escapeHtml(ogUrl)}" />
   <title>${escapeHtml(title)} — cimd</title>
+  <link rel="preload" href="/fonts/plus-jakarta-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="stylesheet" href="/output.css" />
   <script defer src="/plausible.js"></script>
 </head>
