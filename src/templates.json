@@ -600,6 +600,25 @@
     "redirect_uris": ["http://localhost:3000/callback"]
   },
   {
+    "client_id": "https://cimd.cerberauth.com/t/oauth2c-client.json",
+    "client_name": "oauth2c",
+    "description": "oauth2c command-line OAuth 2.0 and OpenID Connect client, using the authorization code flow with PKCE.",
+    "identifier": "oauth2c",
+    "logo_uri": "https://cimd.cerberauth.com/logos/oauth2c.svg",
+    "keywords": ["oauth2c", "oauth2", "oidc", "pkce", "testing", "debugging", "cli"],
+    "application_type": "native",
+    "grant_types": ["authorization_code", "refresh_token"],
+    "response_types": ["code"],
+    "token_endpoint_auth_method": "none",
+    "scope": "openid profile email",
+    "redirect_uris": ["http://localhost:9876/callback", "http://127.0.0.1:9876/callback"],
+    "client_uri": "https://github.com/cloudentity/oauth2c",
+    "example": {
+      "name": "oauth2c: Authorization Code with PKCE and no client authentication",
+      "url": "https://github.com/cloudentity/oauth2c#none-with-pkce"
+    }
+  },
+  {
     "client_id": "https://cimd.cerberauth.com/t/opentofu-client.json",
     "client_name": "OpenTofu",
     "description": "OpenTofu open-source Infrastructure as Code (IaC) tool with OAuth 2.0.",
