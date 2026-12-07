@@ -3,7 +3,8 @@ import { Jwt } from 'hono/utils/jwt'
 import type { Env } from '../types'
 import { jsonError } from '../lib/responses'
 
-const ALLOWED_ALGORITHMS = ['RS256', 'ES256'] as const
+const ACCESS_TOKEN_TYPES = ['at+jwt', 'JWT']
+const ALLOWED_ALGORITHMS = ['RS256', 'ES256', 'EdDSA'] as const
 
 function extractBearerToken(authorization: string | null): string | null {
   if (!authorization) return null
@@ -31,6 +32,7 @@ export function apiAuth(): MiddlewareHandler<{ Bindings: Env }> {
         verification: {
           iss: c.env.CIMD_API_ISSUER,
           aud: c.env.CIMD_API_AUDIENCE,
+          typ: ACCESS_TOKEN_TYPES,
         },
       })
     } catch {
