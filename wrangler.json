@@ -22,8 +22,8 @@
     "CIMD_SERVICE_ORIGIN": "https://cimd.cerberauth.com",
     "CIMD_DEFAULT_TTL_SECONDS": "604800",
     "CIMD_MAX_TTL_SECONDS": "2592000",
-    "CIMD_API_JWKS_URI": "https://oauth.cerberauth.com/.well-known/jwks.json",
-    "CIMD_API_ISSUER": "https://oauth.cerberauth.com",
+    "CIMD_API_JWKS_URI": "https://auth.cerberauth.com/api/auth/jwks",
+    "CIMD_API_ISSUER": "https://auth.cerberauth.com/api/auth",
     "CIMD_API_AUDIENCE": "https://cimd.cerberauth.com"
   },
   "kv_namespaces": [
