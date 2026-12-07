@@ -25,6 +25,30 @@ export async function generateTestKeyPair(kid = 'test-key'): Promise<TestKeyPair
   }
 }
 
+export async function generateEdDsaTestKeyPair(kid = 'test-ed-key'): Promise<TestKeyPair> {
+  const { privateKey, publicKey } = (await crypto.subtle.generateKey({ name: 'Ed25519' }, true, ['sign', 'verify'])) as CryptoKeyPair
+  const privateJwk = (await crypto.subtle.exportKey('jwk', privateKey)) as JsonWebKey
+  const publicJwk = (await crypto.subtle.exportKey('jwk', publicKey)) as JsonWebKey
+  return {
+    privateJwk: { ...privateJwk, alg: 'EdDSA', kid },
+    publicJwk: { ...publicJwk, alg: 'EdDSA', kid },
+  }
+}
+
+const base64Url = (bytes: Uint8Array | string): string =>
+  btoa(typeof bytes === 'string' ? bytes : String.fromCharCode(...bytes))
+    .replace(/\+/g, '-')
+    .replace(/\//g, '_')
+    .replace(/=+$/, '')
+
+/** An RFC 9068 access token as Obol issues it: EdDSA, `typ: at+jwt`. */
+export async function signEdDsaTestJwt(payload: Record<string, unknown>, keyPair: TestKeyPair, typ = 'at+jwt'): Promise<string> {
+  const signingInput = `${base64Url(JSON.stringify({ alg: 'EdDSA', typ, kid: keyPair.privateJwk.kid }))}.${base64Url(JSON.stringify(payload))}`
+  const key = await crypto.subtle.importKey('jwk', keyPair.privateJwk, { name: 'Ed25519' }, false, ['sign'])
+  const signature = new Uint8Array(await crypto.subtle.sign({ name: 'Ed25519' }, key, new TextEncoder().encode(signingInput)))
+  return `${signingInput}.${base64Url(signature)}`
+}
+
 export function signTestJwt(payload: Record<string, unknown>, keyPair: TestKeyPair): Promise<string> {
   return Jwt.sign(payload, keyPair.privateJwk, 'RS256')
 }
