@@ -23,7 +23,7 @@
   "dependencies": {
     "@cerberauth/tokens": "0.4.1",
     "@plausible-analytics/tracker": "0.4.7",
-    "hono": "4.13.23"
+    "hono": "5.0.2"
   },
   "devDependencies": {
     "@cloudflare/workers-types": "5.20261201.1",
