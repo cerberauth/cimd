@@ -7,15 +7,16 @@ import { putClientRecord } from '../lib/kv'
 import { jsonCreated, jsonError } from '../lib/responses'
 
 export async function createClient(c: Context<{ Bindings: Env }>): Promise<Response> {
-  let input: Record<string, unknown>
+  let body: unknown
   try {
-    input = await c.req.json()
+    body = await c.req.json()
   } catch {
     return jsonError(400, 'request body must be valid JSON')
   }
-  if (typeof input !== 'object' || input === null || Array.isArray(input)) {
+  if (typeof body !== 'object' || body === null || Array.isArray(body)) {
     return jsonError(400, 'request body must be a JSON object')
   }
+  const input = body as Record<string, unknown>
 
   const { client_id: _ignoredId, client_id_expires_at: _ignoredExp, ...rest } = input
 
