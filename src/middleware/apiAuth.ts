@@ -35,7 +35,14 @@ export function apiAuth(): MiddlewareHandler<{ Bindings: Env }> {
           typ: ACCESS_TOKEN_TYPES,
         },
       })
-    } catch {
+    } catch (err) {
+      // Never log the token itself — only the failure reason.
+      console.warn({
+        event: 'api_auth_rejected',
+        method: c.req.method,
+        path: c.req.path,
+        reason: err instanceof Error ? err.name : 'unknown',
+      })
       return jsonError(401, 'invalid or expired token')
     }
 

@@ -9,8 +9,8 @@ function templateCard(template: ClientTemplate, origin: string): string {
   const exampleUrl = template.example?.url
 
   const logoHtml = template.logo_uri
-    ? `<img src="${escapeHtml(template.logo_uri)}" alt="${escapeHtml(template.client_name || '')} logo" class="w-8 h-8 object-contain shrink-0 rounded" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.classList.remove('hidden')" /><div class="w-8 h-8 rounded bg-primary/10 text-primary flex items-center justify-center shrink-0 text-xs font-bold hidden font-mono">${escapeHtml((template.client_name || 'C').charAt(0))}</div>`
-    : `<div class="w-8 h-8 rounded bg-primary/10 text-primary flex items-center justify-center shrink-0 text-xs font-bold font-mono">${escapeHtml((template.client_name || 'C').charAt(0))}</div>`
+    ? `<img src="${escapeHtml(template.logo_uri)}" alt="${escapeHtml(template.client_name || '')} logo" class="w-8 h-8 object-contain shrink-0 rounded-md" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.classList.remove('hidden')" /><div class="w-8 h-8 rounded-md bg-primary/10 text-primary flex items-center justify-center shrink-0 text-xs font-bold hidden font-mono">${escapeHtml((template.client_name || 'C').charAt(0))}</div>`
+    : `<div class="w-8 h-8 rounded-md bg-primary/10 text-primary flex items-center justify-center shrink-0 text-xs font-bold font-mono">${escapeHtml((template.client_name || 'C').charAt(0))}</div>`
 
   const appTypeBadge = template.application_type
     ? `<span class="inline-flex items-center px-2 py-0.5 rounded-full text-xs font-medium uppercase tracking-wider ${
@@ -24,12 +24,12 @@ function templateCard(template: ClientTemplate, origin: string): string {
     .slice(0, 4)
     .map(
       (kw) =>
-        `<button type="button" class="tag-filter-btn text-xs px-2 py-0.5 rounded bg-muted/60 text-muted-fg hover:bg-muted hover:text-on-surface transition-colors cursor-pointer" data-tag="${escapeHtml(kw)}">${escapeHtml(kw)}</button>`,
+        `<button type="button" class="tag-filter-btn text-xs px-2 py-0.5 rounded-md bg-muted/60 text-muted-fg hover:bg-muted hover:text-on-surface transition-colors cursor-pointer" data-tag="${escapeHtml(kw)}">${escapeHtml(kw)}</button>`,
     )
     .join('')
 
   return `
-    <article class="template-card bg-card text-card-fg border border-border rounded-xl p-5 hover:border-outline-variant transition-all flex flex-col justify-between"
+    <article class="template-card bg-card text-card-fg border border-border rounded-xl p-5 shadow-sm hover:shadow-md hover:border-outline-variant transition-all flex flex-col justify-between"
       data-id="${escapeHtml(template.identifier || '')}"
       data-name="${escapeHtml((template.client_name || '').toLowerCase())}"
       data-type="${escapeHtml((template.application_type || '').toLowerCase())}"
@@ -40,7 +40,7 @@ function templateCard(template: ClientTemplate, origin: string): string {
           <div class="flex items-center gap-3 min-w-0">
             ${logoHtml}
             <div class="min-w-0">
-              <h2 class="font-semibold text-base tracking-tight truncate">${escapeHtml(template.client_name || 'Unnamed Client')}</h2>
+              <h2 class="font-semibold text-base truncate">${escapeHtml(template.client_name || 'Unnamed Client')}</h2>
               ${template.identifier ? `<p class="font-mono text-xs text-muted-fg truncate">${escapeHtml(template.identifier)}</p>` : ''}
             </div>
           </div>
@@ -69,7 +69,7 @@ function templateCard(template: ClientTemplate, origin: string): string {
                 : ''
           }
         </div>
-        <button type="button" class="copy-client-id-btn text-xs px-2.5 py-1 rounded border border-border bg-surface hover:bg-accent text-on-surface-variant transition-colors cursor-pointer" data-copy="${escapeHtml(template.client_id)}">
+        <button type="button" class="copy-client-id-btn inline-flex items-center h-6 text-xs px-2.5 rounded-md border border-input bg-background shadow-xs hover:bg-accent hover:text-accent-fg text-on-surface-variant transition-colors cursor-pointer outline-none focus-visible:border-ring focus-visible:ring-ring/50 focus-visible:ring-[3px]" data-copy="${escapeHtml(template.client_id)}">
           Copy client_id
         </button>
       </div>
@@ -91,7 +91,7 @@ export function templatesPage(templates: ClientTemplate[], origin: string): stri
         <div class="inline-flex items-center gap-2 bg-primary/10 text-primary text-xs px-3 py-1.5 rounded-full border border-primary/20 mb-6 font-medium uppercase tracking-wider">
           OAuth Client ID Metadata Documents
         </div>
-        <h1 class="text-4xl sm:text-5xl font-bold mb-4 tracking-tight leading-tight">
+        <h1 class="text-display-md sm:text-display-lg font-bold mb-4 tracking-display leading-tight">
           CIMD Templates Catalog
         </h1>
         <p class="text-lg text-muted-fg leading-relaxed mb-6">
@@ -100,7 +100,7 @@ export function templatesPage(templates: ClientTemplate[], origin: string): stri
       </div>
 
       <!-- Search and Filter Controls -->
-      <div class="bg-card border border-border rounded-xl p-5 mb-8 space-y-4">
+      <div class="bg-card border border-border rounded-xl p-5 mb-8 space-y-4 shadow-sm">
         <div class="flex flex-col sm:flex-row gap-3">
           <div class="relative flex-1">
             <div class="absolute inset-y-0 left-0 pl-3.5 flex items-center pointer-events-none text-muted-fg">
@@ -110,7 +110,7 @@ export function templatesPage(templates: ClientTemplate[], origin: string): stri
             </div>
             <input id="template-search-input" type="search" autocomplete="off" spellcheck="false"
               placeholder="Search templates by framework, keyword, or language (press '/' to focus)..."
-              class="w-full pl-10 pr-10 py-2.5 text-sm bg-surface border border-border rounded-lg text-on-surface placeholder:text-muted-fg focus:outline-none focus:ring-2 focus:ring-ring" />
+              class="w-full pl-10 pr-10 py-2.5 text-sm bg-transparent border border-input rounded-md text-on-surface shadow-xs placeholder:text-muted-fg outline-none transition-[color,box-shadow] focus-visible:border-ring focus-visible:ring-ring/50 focus-visible:ring-[3px]" />
             <button id="template-search-clear" type="button" class="absolute inset-y-0 right-0 pr-3 flex items-center text-muted-fg hover:text-on-surface hidden cursor-pointer" aria-label="Clear search">
               <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
@@ -118,11 +118,11 @@ export function templatesPage(templates: ClientTemplate[], origin: string): stri
             </button>
           </div>
 
-          <div class="flex items-center gap-1 bg-surface border border-border rounded-lg p-1 shrink-0" role="group" aria-label="Application Type Filter">
-            <button type="button" data-filter-type="all" class="type-filter-btn px-3 py-1.5 rounded-md text-xs font-medium bg-primary text-primary-fg transition-colors" aria-pressed="true">All</button>
-            <button type="button" data-filter-type="spa" class="type-filter-btn px-3 py-1.5 rounded-md text-xs font-medium text-muted-fg hover:text-on-surface transition-colors" aria-pressed="false">SPA</button>
-            <button type="button" data-filter-type="web" class="type-filter-btn px-3 py-1.5 rounded-md text-xs font-medium text-muted-fg hover:text-on-surface transition-colors" aria-pressed="false">Web App</button>
-            <button type="button" data-filter-type="native" class="type-filter-btn px-3 py-1.5 rounded-md text-xs font-medium text-muted-fg hover:text-on-surface transition-colors" aria-pressed="false">Native / CLI</button>
+          <div class="inline-flex h-9 items-center bg-muted rounded-lg p-[3px] shrink-0" role="group" aria-label="Application Type Filter">
+            <button type="button" data-filter-type="all" class="type-filter-btn inline-flex items-center justify-center px-3 py-1 rounded-md border border-transparent text-xs font-medium whitespace-nowrap transition-[color,box-shadow] outline-none focus-visible:border-ring focus-visible:ring-ring/50 focus-visible:ring-[3px] bg-background text-on-surface shadow-sm" aria-pressed="true">All</button>
+            <button type="button" data-filter-type="spa" class="type-filter-btn inline-flex items-center justify-center px-3 py-1 rounded-md border border-transparent text-xs font-medium whitespace-nowrap transition-[color,box-shadow] outline-none focus-visible:border-ring focus-visible:ring-ring/50 focus-visible:ring-[3px] text-muted-fg hover:text-on-surface" aria-pressed="false">SPA</button>
+            <button type="button" data-filter-type="web" class="type-filter-btn inline-flex items-center justify-center px-3 py-1 rounded-md border border-transparent text-xs font-medium whitespace-nowrap transition-[color,box-shadow] outline-none focus-visible:border-ring focus-visible:ring-ring/50 focus-visible:ring-[3px] text-muted-fg hover:text-on-surface" aria-pressed="false">Web App</button>
+            <button type="button" data-filter-type="native" class="type-filter-btn inline-flex items-center justify-center px-3 py-1 rounded-md border border-transparent text-xs font-medium whitespace-nowrap transition-[color,box-shadow] outline-none focus-visible:border-ring focus-visible:ring-ring/50 focus-visible:ring-[3px] text-muted-fg hover:text-on-surface" aria-pressed="false">Native / CLI</button>
           </div>
         </div>
 
@@ -161,13 +161,13 @@ export function templatesPage(templates: ClientTemplate[], origin: string): stri
       </div>
 
       <!-- Empty Search State -->
-      <div id="templates-empty" class="hidden text-center py-16 bg-card border border-border rounded-xl p-8 max-w-xl mx-auto">
+      <div id="templates-empty" class="hidden text-center py-16 bg-card border border-border rounded-xl p-8 max-w-xl mx-auto shadow-sm">
         <svg class="w-12 h-12 text-muted-fg mx-auto mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
           <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
         </svg>
         <h2 class="text-lg font-bold mb-2">No templates found</h2>
         <p class="text-muted-fg text-sm mb-6" id="empty-message">No templates matched your search criteria.</p>
-        <button id="reset-search-btn" type="button" class="inline-flex items-center gap-2 bg-primary text-primary-fg font-semibold hover:bg-primary/90 px-4 py-2 rounded-lg transition-all text-xs cursor-pointer">
+        <button id="reset-search-btn" type="button" class="inline-flex items-center justify-center gap-2 h-9 px-3 rounded-lg bg-primary text-primary-fg text-sm font-semibold whitespace-nowrap transition-all hover:bg-primary/90 hover:shadow-lg hover:shadow-primary/25 cursor-pointer outline-none focus-visible:border-ring focus-visible:ring-ring/50 focus-visible:ring-[3px]">
           Clear search & filters
         </button>
       </div>
@@ -324,8 +324,9 @@ export function templatesPage(templates: ClientTemplate[], origin: string): stri
           typeButtons.forEach(function (btn) {
             var active = btn.getAttribute('data-filter-type') === currentType
             btn.setAttribute('aria-pressed', active ? 'true' : 'false')
-            btn.classList.toggle('bg-primary', active)
-            btn.classList.toggle('text-primary-fg', active)
+            btn.classList.toggle('bg-background', active)
+            btn.classList.toggle('text-on-surface', active)
+            btn.classList.toggle('shadow-sm', active)
             btn.classList.toggle('text-muted-fg', !active)
           })
         }
