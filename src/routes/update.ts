@@ -18,15 +18,16 @@ export async function updateClient(c: Context<{ Bindings: Env }>): Promise<Respo
     return jsonError(401, 'missing or invalid owner token')
   }
 
-  let input: Record<string, unknown>
+  let body: unknown
   try {
-    input = await c.req.json()
+    body = await c.req.json()
   } catch {
     return jsonError(400, 'request body must be valid JSON')
   }
-  if (typeof input !== 'object' || input === null || Array.isArray(input)) {
+  if (typeof body !== 'object' || body === null || Array.isArray(body)) {
     return jsonError(400, 'request body must be a JSON object')
   }
+  const input = body as Record<string, unknown>
 
   const {
     client_id: _ignoredId,
