@@ -9,6 +9,11 @@ export interface Env {
   CIMD_API_JWKS_URI: string
   CIMD_API_ISSUER?: string
   CIMD_API_AUDIENCE?: string
+  // Rate limiting bindings (see `ratelimits` in wrangler.json). Optional so
+  // local dev and tests run without them; the middleware skips when absent.
+  API_RATE_LIMITER?: RateLimit
+  VALIDATE_RATE_LIMITER?: RateLimit
+  SERVE_RATE_LIMITER?: RateLimit
 }
 
 export type TokenEndpointAuthMethod = 'none' | 'private_key_jwt'

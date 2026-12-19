@@ -112,7 +112,7 @@ function fieldTable(rows: FieldRow[]): string {
           ${rows
             .map(
               (row) => `
-            <tr class="border-b border-border last:border-0">
+            <tr class="border-b border-border last:border-0 transition-colors hover:bg-muted/50">
               <td class="py-2.5 pr-4 align-top font-mono text-xs whitespace-nowrap text-on-surface">${escapeHtml(row.name)}</td>
               <td class="py-2.5 pr-4 align-top whitespace-nowrap text-xs text-muted-fg">${escapeHtml(row.type)}</td>
               <td class="py-2.5 align-top text-muted-fg leading-relaxed">${escapeHtml(row.note)}</td>
@@ -132,7 +132,7 @@ export function validatorPage(origin: string): string {
     'CIMD Validator',
     `
     <section class="max-w-4xl mx-auto px-6 pt-16 pb-10">
-      <h1 class="text-4xl font-bold mb-3 tracking-tight">CIMD Validator</h1>
+      <h1 class="text-display-md font-bold mb-3 tracking-display">CIMD Validator</h1>
       <p class="text-muted-fg text-lg leading-relaxed max-w-2xl">
         Check a Client ID Metadata Document against the
         <a href="https://datatracker.ietf.org/doc/draft-ietf-oauth-client-id-metadata-document/" target="_blank" rel="noopener" class="text-primary hover:text-primary/80">CIMD draft</a>
@@ -141,17 +141,17 @@ export function validatorPage(origin: string): string {
     </section>
 
     <section class="max-w-4xl mx-auto px-6 pb-16">
-      <div class="bg-card text-card-fg border border-border rounded-xl p-6">
-        <div class="flex gap-2 mb-4" role="tablist">
-          <button type="button" data-tab="url" class="cimd-tab inline-flex items-center px-4 py-2 rounded-lg text-sm font-medium border border-border bg-primary text-primary-fg transition-colors" aria-pressed="true">client_id URL</button>
-          <button type="button" data-tab="json" class="cimd-tab inline-flex items-center px-4 py-2 rounded-lg text-sm font-medium border border-border bg-surface text-on-surface-variant hover:bg-accent transition-colors" aria-pressed="false">Raw JSON</button>
+      <div class="bg-card text-card-fg border border-border rounded-xl p-6 shadow-sm">
+        <div class="inline-flex h-9 items-center rounded-lg bg-muted p-[3px] mb-4" role="group" aria-label="Input type">
+          <button type="button" data-tab="url" class="cimd-tab inline-flex items-center justify-center px-3 py-1 rounded-md border border-transparent text-sm font-medium whitespace-nowrap transition-[color,box-shadow] outline-none focus-visible:border-ring focus-visible:ring-ring/50 focus-visible:ring-[3px] bg-background text-on-surface shadow-sm" aria-pressed="true">client_id URL</button>
+          <button type="button" data-tab="json" class="cimd-tab inline-flex items-center justify-center px-3 py-1 rounded-md border border-transparent text-sm font-medium whitespace-nowrap transition-[color,box-shadow] outline-none focus-visible:border-ring focus-visible:ring-ring/50 focus-visible:ring-[3px] text-muted-fg hover:text-on-surface" aria-pressed="false">Raw JSON</button>
         </div>
 
         <div data-panel="url">
           <label for="cimd-url-input" class="block text-xs font-medium text-muted-fg mb-2">client_id URL</label>
           <input id="cimd-url-input" type="text" inputmode="url" autocomplete="off" spellcheck="false"
             placeholder="https://example.com/oauth/client-metadata.json"
-            class="w-full font-mono text-sm bg-surface border border-border rounded-lg px-4 py-3 text-on-surface placeholder:text-muted-fg focus:outline-none focus:ring-2 focus:ring-ring" />
+            class="w-full font-mono text-sm bg-transparent border border-input rounded-md px-3 py-2.5 text-on-surface shadow-xs placeholder:text-muted-fg outline-none transition-[color,box-shadow] focus-visible:border-ring focus-visible:ring-ring/50 focus-visible:ring-[3px]" />
           <p class="text-xs text-muted-fg mt-2">Fetched server-side. Redirects are not followed, per the draft.</p>
         </div>
 
@@ -164,11 +164,11 @@ export function validatorPage(origin: string): string {
   "redirect_uris": ["https://example.com/oauth/callback"],
   "token_endpoint_auth_method": "none"
 }'
-            class="w-full font-mono text-sm bg-surface border border-border rounded-lg px-4 py-3 text-on-surface placeholder:text-muted-fg focus:outline-none focus:ring-2 focus:ring-ring"></textarea>
+            class="w-full font-mono text-sm bg-transparent border border-input rounded-md px-3 py-2.5 text-on-surface shadow-xs placeholder:text-muted-fg outline-none transition-[color,box-shadow] focus-visible:border-ring focus-visible:ring-ring/50 focus-visible:ring-[3px]"></textarea>
         </div>
 
         <div class="mt-4 flex items-center gap-3">
-          <button type="button" id="cimd-validate-btn" class="inline-flex items-center gap-2 bg-primary text-primary-fg font-semibold hover:bg-primary/90 px-5 py-2.5 rounded-lg transition-all text-sm disabled:opacity-50">Validate</button>
+          <button type="button" id="cimd-validate-btn" class="inline-flex items-center justify-center gap-2 h-10 px-4 rounded-lg bg-primary text-primary-fg text-sm font-semibold whitespace-nowrap transition-all hover:bg-primary/90 hover:shadow-lg hover:shadow-primary/25 outline-none focus-visible:border-ring focus-visible:ring-ring/50 focus-visible:ring-[3px] disabled:pointer-events-none disabled:opacity-50">Validate</button>
           <span id="cimd-validate-status" class="text-xs text-muted-fg"></span>
         </div>
 
@@ -177,34 +177,34 @@ export function validatorPage(origin: string): string {
     </section>
 
     <section class="max-w-4xl mx-auto px-6 pb-12">
-      <h2 class="text-2xl font-bold mb-2">Fields</h2>
+      <h2 class="text-headline-lg font-bold tracking-tight mb-2">Fields</h2>
       <p class="text-muted-fg text-sm mb-6 max-w-2xl">What this validator checks against the RFC&nbsp;7591 registry and the CIMD draft's restrictions on top of it.</p>
 
       <div class="mb-6">
-        <h3 class="text-sm font-semibold uppercase tracking-wide text-destructive mb-2">Required</h3>
-        <div class="bg-card border border-border rounded-xl px-5">${fieldTable(REQUIRED_FIELDS)}</div>
+        <h3 class="text-sm font-semibold uppercase tracking-wider text-destructive mb-2">Required</h3>
+        <div class="bg-card border border-border rounded-xl px-5 shadow-sm">${fieldTable(REQUIRED_FIELDS)}</div>
       </div>
 
       <div class="mb-6">
-        <h3 class="text-sm font-semibold uppercase tracking-wide text-warning mb-2">Recommended</h3>
-        <div class="bg-card border border-border rounded-xl px-5">${fieldTable(RECOMMENDED_FIELDS)}</div>
+        <h3 class="text-sm font-semibold uppercase tracking-wider text-warning mb-2">Recommended</h3>
+        <div class="bg-card border border-border rounded-xl px-5 shadow-sm">${fieldTable(RECOMMENDED_FIELDS)}</div>
       </div>
 
       <div class="mb-6">
-        <h3 class="text-sm font-semibold uppercase tracking-wide text-muted-fg mb-2">Optional</h3>
-        <div class="bg-card border border-border rounded-xl px-5">${fieldTable(OPTIONAL_FIELDS)}</div>
+        <h3 class="text-sm font-semibold uppercase tracking-wider text-muted-fg mb-2">Optional</h3>
+        <div class="bg-card border border-border rounded-xl px-5 shadow-sm">${fieldTable(OPTIONAL_FIELDS)}</div>
       </div>
 
       <div>
-        <h3 class="text-sm font-semibold uppercase tracking-wide text-destructive mb-2">Forbidden</h3>
-        <div class="bg-card border border-border rounded-xl px-5">${fieldTable(FORBIDDEN_FIELDS)}</div>
+        <h3 class="text-sm font-semibold uppercase tracking-wider text-destructive mb-2">Forbidden</h3>
+        <div class="bg-card border border-border rounded-xl px-5 shadow-sm">${fieldTable(FORBIDDEN_FIELDS)}</div>
       </div>
     </section>
 
     <section class="max-w-4xl mx-auto px-6 pb-20">
-      <h2 class="text-2xl font-bold mb-2">Checklist</h2>
+      <h2 class="text-headline-lg font-bold tracking-tight mb-2">Checklist</h2>
       <p class="text-muted-fg text-sm mb-6 max-w-2xl">What an authorization server is expected to check before it trusts a client_id URL and the document behind it — and what this validator applies.</p>
-      <div class="bg-card border border-border rounded-xl p-6">
+      <div class="bg-card border border-border rounded-xl p-6 shadow-sm">
         <ul class="space-y-3">
           ${CHECKLIST.map(
             (item) => `
@@ -227,10 +227,10 @@ export function validatorPage(origin: string): string {
             tabs.forEach(function (t) {
               var active = t === tab
               t.setAttribute('aria-pressed', active ? 'true' : 'false')
-              t.classList.toggle('bg-primary', active)
-              t.classList.toggle('text-primary-fg', active)
-              t.classList.toggle('bg-surface', !active)
-              t.classList.toggle('text-on-surface-variant', !active)
+              t.classList.toggle('bg-background', active)
+              t.classList.toggle('text-on-surface', active)
+              t.classList.toggle('shadow-sm', active)
+              t.classList.toggle('text-muted-fg', !active)
             })
             Object.keys(panels).forEach(function (key) {
               panels[key].classList.toggle('hidden', key !== target)
@@ -303,7 +303,7 @@ export function validatorPage(origin: string): string {
 
               if (!result.ok) {
                 resultEl.innerHTML =
-                  '<div class="rounded-lg border border-destructive/30 bg-destructive/5 px-4 py-3 text-sm text-destructive">' +
+                  '<div class="rounded-lg border border-destructive/30 bg-card px-4 py-3 text-sm text-destructive">' +
                   escapeHtml(result.body.error || 'Request failed.') +
                   '</div>'
                 return
@@ -311,8 +311,8 @@ export function validatorPage(origin: string): string {
 
               var body = result.body
               var banner = body.valid
-                ? '<div class="rounded-lg border border-success/30 bg-success/10 px-4 py-3 text-sm text-success font-medium mb-4">Valid CIMD document.</div>'
-                : '<div class="rounded-lg border border-destructive/30 bg-destructive/10 px-4 py-3 text-sm text-destructive font-medium mb-4">' +
+                ? '<div class="rounded-lg border border-success/30 bg-card px-4 py-3 text-sm text-success font-medium mb-4">Valid CIMD document.</div>'
+                : '<div class="rounded-lg border border-destructive/30 bg-card px-4 py-3 text-sm text-destructive font-medium mb-4">' +
                   body.errors.length +
                   ' error' +
                   (body.errors.length === 1 ? '' : 's') +
@@ -333,7 +333,7 @@ export function validatorPage(origin: string): string {
               status.textContent = ''
               resultEl.classList.remove('hidden')
               resultEl.innerHTML =
-                '<div class="rounded-lg border border-destructive/30 bg-destructive/5 px-4 py-3 text-sm text-destructive">' +
+                '<div class="rounded-lg border border-destructive/30 bg-card px-4 py-3 text-sm text-destructive">' +
                 escapeHtml(err && err.message ? err.message : 'Request failed.') +
                 '</div>'
             })

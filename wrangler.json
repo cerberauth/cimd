@@ -2,12 +2,13 @@
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "cimd",
   "main": "src/index.ts",
-  "compatibility_date": "2026-08-22",
+  "compatibility_date": "2026-12-16",
   "compatibility_flags": [],
   "build": {
     "command": "npm run build:assets"
   },
   "workers_dev": false,
+  "upload_source_maps": true,
   "preview_urls": false,
   "routes": [
     {
@@ -31,8 +32,37 @@
       "binding": "CIMD_CLIENTS"
     }
   ],
+  "ratelimits": [
+    {
+      "name": "API_RATE_LIMITER",
+      "namespace_id": "4101",
+      "simple": { "limit": 60, "period": 60 }
+    },
+    {
+      "name": "VALIDATE_RATE_LIMITER",
+      "namespace_id": "4102",
+      "simple": { "limit": 20, "period": 60 }
+    },
+    {
+      "name": "SERVE_RATE_LIMITER",
+      "namespace_id": "4103",
+      "simple": { "limit": 300, "period": 60 }
+    }
+  ],
   "observability": {
     "enabled": true,
-    "head_sampling_rate": 0.1
+    "redact_query_string": true,
+    "issues": {
+      "enabled": true
+    },
+    "logs": {
+      "enabled": true,
+      "invocation_logs": true,
+      "head_sampling_rate": 1
+    },
+    "traces": {
+      "enabled": true,
+      "head_sampling_rate": 0.1
+    }
   }
 }
