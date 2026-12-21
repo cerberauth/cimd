@@ -40,6 +40,9 @@ export function layout(title: string, body: string, description?: string, url?: 
   <link rel="canonical" href="${escapeHtml(ogUrl)}" />
   <title>${escapeHtml(title)} — cimd</title>
   <link rel="preload" href="/fonts/plus-jakarta-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="icon" type="image/x-icon" sizes="48x48" href="/favicon.ico" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
   <link rel="stylesheet" href="/output.css" />
   <script defer src="/plausible.js"></script>
 </head>

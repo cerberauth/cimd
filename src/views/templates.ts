@@ -167,7 +167,7 @@ export function templatesPage(templates: ClientTemplate[], origin: string): stri
         </svg>
         <h2 class="text-lg font-bold mb-2">No templates found</h2>
         <p class="text-muted-fg text-sm mb-6" id="empty-message">No templates matched your search criteria.</p>
-        <button id="reset-search-btn" type="button" class="inline-flex items-center justify-center gap-2 h-9 px-3 rounded-lg bg-primary text-primary-fg text-sm font-semibold whitespace-nowrap transition-all hover:bg-primary/90 hover:shadow-lg hover:shadow-primary/25 cursor-pointer outline-none focus-visible:border-ring focus-visible:ring-ring/50 focus-visible:ring-[3px]">
+        <button id="reset-search-btn" type="button" class="inline-flex items-center justify-center gap-2 h-9 px-3 rounded-lg bg-primary text-primary-fg text-sm font-semibold whitespace-nowrap transition-all hover:bg-primary-container cursor-pointer outline-none focus-visible:border-ring focus-visible:ring-ring/50 focus-visible:ring-[3px]">
           Clear search & filters
         </button>
       </div>

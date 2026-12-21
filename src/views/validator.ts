@@ -168,7 +168,7 @@ export function validatorPage(origin: string): string {
         </div>
 
         <div class="mt-4 flex items-center gap-3">
-          <button type="button" id="cimd-validate-btn" class="inline-flex items-center justify-center gap-2 h-10 px-4 rounded-lg bg-primary text-primary-fg text-sm font-semibold whitespace-nowrap transition-all hover:bg-primary/90 hover:shadow-lg hover:shadow-primary/25 outline-none focus-visible:border-ring focus-visible:ring-ring/50 focus-visible:ring-[3px] disabled:pointer-events-none disabled:opacity-50">Validate</button>
+          <button type="button" id="cimd-validate-btn" class="inline-flex items-center justify-center gap-2 h-10 px-4 rounded-lg bg-primary text-primary-fg text-sm font-semibold whitespace-nowrap transition-all hover:bg-primary-container outline-none focus-visible:border-ring focus-visible:ring-ring/50 focus-visible:ring-[3px] disabled:pointer-events-none disabled:opacity-50">Validate</button>
           <span id="cimd-validate-status" class="text-xs text-muted-fg"></span>
         </div>
 
