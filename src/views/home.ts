@@ -39,7 +39,7 @@ export function homePage(origin: string): string {
           CIMD lets an OAuth client identify itself with a URL instead of a pre-registered client ID. The URL points to a JSON document containing the client's metadata.
         </p>
         <div class="flex items-center gap-3 flex-wrap">
-          <a href="/t/" class="inline-flex items-center justify-center gap-2 h-11 px-8 rounded-lg bg-primary text-primary-fg text-sm font-semibold whitespace-nowrap transition-all hover:bg-primary/90 hover:shadow-lg hover:shadow-primary/25 hover:text-primary-fg outline-none focus-visible:border-ring focus-visible:ring-ring/50 focus-visible:ring-[3px]">Browse templates →</a>
+          <a href="/t/" class="inline-flex items-center justify-center gap-2 h-11 px-8 rounded-lg bg-primary text-primary-fg text-sm font-semibold whitespace-nowrap transition-all hover:bg-primary-container hover:text-primary-fg outline-none focus-visible:border-ring focus-visible:ring-ring/50 focus-visible:ring-[3px]">Browse templates →</a>
           <a href="https://datatracker.ietf.org/doc/draft-ietf-oauth-client-id-metadata-document/" target="_blank" rel="noopener" class="inline-flex items-center justify-center gap-2 h-11 px-8 rounded-lg border border-input bg-background text-sm font-medium whitespace-nowrap shadow-xs transition-all hover:bg-accent hover:text-accent-fg outline-none focus-visible:border-ring focus-visible:ring-ring/50 focus-visible:ring-[3px]">Read the IETF draft</a>
         </div>
       </div>
