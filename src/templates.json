@@ -640,7 +640,7 @@
     "client_uri": "https://opentofu.org/",
     "example": {
       "name": "OpenTofu Login Protocol",
-      "url": "https://opentofu.org/docs/internals/login/"
+      "url": "https://opentofu.org/docs/internals/login-protocol/"
     }
   },
   {
@@ -1130,7 +1130,7 @@
     "client_uri": "https://www.terraform.io/",
     "example": {
       "name": "Terraform Login Protocol",
-      "url": "https://developer.hashicorp.com/terraform/internals/login"
+      "url": "https://developer.hashicorp.com/terraform/internals/login-protocol"
     }
   },
   {

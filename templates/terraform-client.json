@@ -20,6 +20,6 @@
   "client_uri": "https://www.terraform.io/",
   "example": {
     "name": "Terraform Login Protocol",
-    "url": "https://developer.hashicorp.com/terraform/internals/login"
+    "url": "https://developer.hashicorp.com/terraform/internals/login-protocol"
   }
 }

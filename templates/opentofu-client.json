@@ -20,6 +20,6 @@
   "client_uri": "https://opentofu.org/",
   "example": {
     "name": "OpenTofu Login Protocol",
-    "url": "https://opentofu.org/docs/internals/login/"
+    "url": "https://opentofu.org/docs/internals/login-protocol/"
   }
 }
